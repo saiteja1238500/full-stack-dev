@@ -1,0 +1,3474 @@
+﻿Exp No: 1a										Date:
+Working of Lists
+
+Aim: To Create a HTML program, to explain the working of ordered list, unordered list, nested lists and ordered list in an unordered list and definition lists.
+
+Description: 
+  Ordered List (<ol>)
+* Displays items in a numbered sequence (1, 2, 3...) or other numbering styles like Roman numerals (I, II, III...) or alphabets (a, b, c...).
+* Useful when the order of items is important, such as steps in a process.
+  Unordered List (<ul>)
+* Displays items with bullet points (●, ○, etc.) instead of numbers.
+* Useful when the order of items does not matter, such as listing features.
+  Nested Lists
+* A list inside another list (either ordered or unordered).
+* Helps in representing hierarchical or grouped data, like chapters and their sub-topics.
+  Ordered List inside Unordered List
+* Combines both list types, where the parent list has bullet points, and the child list uses numbering.
+* Commonly used in outlines or multi-level menus.
+  Definition List (<dl>, <dt>, <dd>)
+* A list of terms and their corresponding definitions.
+* Each item is made of a term (<dt>) and a description (<dd>).
+* Useful for glossaries, FAQs, or description-based content.
+
+Program:
+<!DOCTYPE html>
+<html>
+<head>
+  <title>HTML Lists Example</title>
+</head>
+<body>
+  <h2>1. Ordered List</h2>
+  <ol>
+    <li>Install tools</li>
+    <li>Write code</li>
+    <li>Test the program</li>
+    <li>Deploy application</li>
+  </ol>
+  <h2>2. Unordered List</h2>
+  <ul>
+    <li>Milk</li>
+    <li>Bread</li>
+    <li>Eggs</li>
+    <li>Vegetables</li>
+  </ul>
+  <h2>3. Nested Lists</h2>
+  <ol>
+    <li>Chapter 1
+      <ul>
+        <li>Section 1.1</li>
+        <li>Section 1.2
+          <ol>
+            <li>Subsection 1.2.1</li>
+            <li>Subsection 1.2.2</li>
+          </ol>
+        </li>
+      </ul>
+    </li>
+    <li>Chapter 2
+      <ul>
+        <li>Section 2.1</li>
+        <li>Section 2.2</li>
+      </ul>
+    </li>
+  </ol>
+  <h2>4. Ordered List inside an Unordered List</h2>
+  <ul>
+    <li>Prepare Ingredients
+      <ol>
+        <li>Wash vegetables</li>
+        <li>Chop onions</li>
+        <li>Measure spices</li>
+      </ol>
+    </li>
+    <li>Cooking Process
+      <ol>
+        <li>Heat oil</li>
+        <li>Sauté onions</li>
+        <li>Add spices and vegetables</li>
+      </ol>
+    </li>
+  </ul>
+  <h2>5. Definition List</h2>
+  <dl>
+    <dt>HTML</dt>
+    <dd>HyperText Markup Language used to create web pages.</dd>
+    <dt>CSS</dt>
+    <dd>Cascading Style Sheets used for styling web pages.</dd>
+    <dt>JavaScript</dt>
+    <dd>A programming language used to make web pages interactive.</dd>
+  </dl>
+</body>
+</html>
+
+Output:
+
+
+
+
+
+
+
+
+
+Exp No:1b									Date:
+Working of Hyperlinks
+
+Aim: To Create a HTML program, to explain the working of hyperlinks using <a> tag and href, target  Attributes.
+
+Description:
+  <a> tag: The anchor tag is used to create hyperlinks.
+Example: <a href="https://www.example.com">Visit Example</a>
+  href attribute:
+* Stands for Hypertext Reference.
+* Specifies the destination URL or section the link will point to.
+* Without href, the <a> tag will not be a clickable link.
+  target attribute:
+* Defines where to open the linked document.
+* Common values:
+o _self → Opens in the same tab (default).
+o _blank → Opens in a new tab or window.
+o _parent → Opens in the parent frame.
+o _top → Opens in the full body of the window.
+o 
+Program:
+<!DOCTYPE html>
+<html>
+<head>
+  <title>HTML Hyperlinks Example</title>
+</head>
+<body>
+  <h1>Hyperlinks Demonstration</h1>
+  <p>This program shows how to create hyperlinks using the &lt;a&gt; tag with href and target attributes.</p>
+  <h2>1. Basic Hyperlink (href)</h2>
+  <p>Visit <a href="https://www.google.com">Google</a> using the href attribute.</p>
+  <h2>2. Hyperlink with target="_blank"</h2>
+  <p>
+    Open <a href="https://www.wikipedia.org" target="_blank">Wikipedia</a> in a new tab using target="_blank".
+  </p>
+  <h2>3. Hyperlink with target="_self"</h2>
+  <p>
+    Open <a href="https://www.github.com" target="_self">GitHub</a> in the same tab using target="_self".
+  </p>
+  <h2>4. Internal Hyperlink</h2>
+  <p>
+    Jump to the <a href="#bottom">bottom of this page</a> using href="#id".
+  </p>
+  <h2 id="bottom">Bottom of the Page</h2>
+  <p>You have reached the bottom using an internal link!</p>
+</body>
+</html>
+
+Output:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Exp:1c										Date:
+Working of Images in Lists
+
+Aim: To Implement a HTML document that has your image and your friend's image with a specific height and width. Also when clicked on the images it should navigate to their respective profiles.
+Description:
+  The HTML document demonstrates the use of images as hyperlinks.
+  The <img> tag is used to display my image and my friends' images.
+  The width and height attributes are applied to the images to set a specific size.
+  Each image is placed inside an <a> (anchor) tag to make the image clickable.
+  The href attribute of the <a> tag contains the link to the respective LinkedIn profile.
+  The target="_blank" attribute is used so that the profile opens in a new tab.
+  When a user clicks on an image, it navigates directly to that person's LinkedIn profile.
+  This shows how images and hyperlinks can be combined to create an interactive webpage.
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EXP-1c: Image Hyperlinks</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+    }
+    h1 {
+      color: darkblue;
+    }
+    .profile-images {
+      list-style: none;
+      padding: 0;
+    }
+    .profile-images li {
+      display: inline-block;
+      margin: 15px;
+    }
+    .profile-images img {
+      width: 200px;
+      height: 200px;
+      border-radius: 10px;
+      border: 2px solid #333;
+    }
+  </style>
+</head>
+<body>
+  <h1>My Profile and My Friends' Profiles</h1>
+  <p>Click on an image to visit the respective LinkedIn profile.</p>
+
+  <ul class="profile-images">
+    <li>
+      <a href="https://www.linkedin.com/in/tarun-gude98/" target="_blank">
+        <img src="./tarun.jpeg" alt="Tarun">
+      </a>
+      <p>Tarun</p>
+    </li>
+    <li>
+      <a href="https://www.linkedin.com/in/nuthanaraju-annamreddy-7416912a0/" target="_blank">
+        <img src="./pushpa.jpeg" alt="PushpaRaj">
+      </a>
+      <p>Pushpa Raj</p>
+    </li>
+    <li>
+      <a href="https://www.linkedin.com/in/nuthanaraju-annamreddy-7416912a0/" target="_blank">
+        <img src="./nuthan.jpeg" alt="NuthanRaju">
+      </a>
+      <p>Nuthan Raj</p>
+    </li>
+    <li>
+      <a href="https://www.linkedin.com/in/koppurothi-saiteja-a28a49357/" target="_blank">
+        <img src="./teja.jpeg" alt="SaiTeja">
+      </a>
+      <p>Sai Teja</p>
+    </li>
+  </ul>
+</body>
+</html>
+
+
+
+
+
+
+
+
+Output:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Exp:1d 										Date:
+Working of Thumbnails in Image Gallery using HTML
+Aim: To create an HTML document that demonstrates the use of thumbnails (100×100 pixels) instead of placing large images directly on a page. Each thumbnail image will act as a hyperlink that opens the full-sized version of the image, thus creating an image gallery.
+Description:
+  This program demonstrates how to use small thumbnail images to improve webpage loading speed and design.
+  The <img> tag is used to display images as thumbnails by setting width="100" and height="100".
+  Each thumbnail is enclosed within an <a> tag, where the href attribute points to the full-sized image.
+  When a user clicks on a thumbnail, the corresponding original large image opens in the browser.
+  This technique is commonly used in image galleries to provide a preview of multiple images without consuming too much space or bandwidth.
+  It enhances user experience by giving users a quick overview and allowing them to view images in detail only if required.
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exp:1d</title>
+</head>
+<body>
+  <h1 style="text-align:center; color:darkblue;">Image Gallery using Thumbnails</h1>
+  <p style="text-align:center;">Click on a thumbnail to view the full-sized image.</p>
+  <div style="text-align:center;">
+    <a href="tarun.jpeg" target="_blank">
+      <img src="tarun.jpeg" alt="Tarun" width="100" height="100"
+           style="margin:10px; border:2px solid #333; border-radius:10px; cursor:pointer;">
+    </a>
+    <a href="pushpa.jpeg" target="_blank">
+      <img src="pushpa.jpeg" alt="Pushpa Raj" width="100" height="100"
+           style="margin:10px; border:2px solid #333; border-radius:10px; cursor:pointer;">
+    </a>
+    <a href="nuthan.jpeg" target="_blank">
+      <img src="nuthan.jpeg" alt="Nuthan Raju" width="100" height="100"
+           style="margin:10px; border:2px solid #333; border-radius:10px; cursor:pointer;">
+    </a>
+  <a href="teja.jpeg" target="_blank">
+      <img src="teja.jpeg" alt="Sai Teja" width="100" height="100"
+           style="margin:10px; border:2px solid #333; border-radius:10px; cursor:pointer;">
+    </a>
+  </div>
+</body>
+</html>
+
+Output: 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Exp:2a										Date:
+Working of Tables
+Aim:  To Create a HTML program, to explain the working of tables. (use tags: <table>, <tr>, <th>,<td> and attributes: border, rowspan, colspan)
+Description: 
+  The program demonstrates the working of HTML tables using the <table> tag.
+  The <tr> tag is used to define each row of the table.
+  The <th> tag is used to create table headers, which appear bold and centered by default.
+  The <td> tag is used to insert table data cells within rows.
+  The border attribute is used to display visible borders around the table and its cells.
+  The rowspan attribute is used to allow a cell to span multiple rows (e.g., Break and Lunch cells).
+  The colspan attribute is used to allow a cell to span multiple columns (e.g., Labs and Aptitude).
+  Together, these tags and attributes help in organizing data neatly in a structured tabular format.
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Working of Tables</title>
+</head>
+<body>
+  <h2>III IT B.Tech Timetable</h2>
+  <table border="2" cellpadding="10" cellspacing="0">
+    <tr>
+      <th>Day / Period</th>
+      <th>09:00 - 10:00</th>
+      <th>10:00 - 11:00</th>
+      <th>11:00 - 11:10</th>
+      <th>11:10 - 12:10</th>
+      <th>12:10 - 01:10</th>
+      <th>01:10 - 02:10</th>
+      <th>02:10 - 03:10</th>
+      <th>03:10 - 04:30</th>
+    </tr>
+    <tr>
+      <td>Monday</td>
+      <td>AT&amp;CD</td>
+      <td>DWDM</td>
+      <td rowspan="6">Break</td>
+      <td>AOR</td>
+      <td>AJ</td>
+      <td rowspan="6">Lunch</td>
+      <td>AJ Lab (R&amp;D Project Lab)</td>
+      <td>AJ</td>
+    </tr>
+    <tr>
+      <td>Tuesday</td>
+      <td>CN</td>
+      <td>TPL</td>
+      <td>DWDM</td>
+      <td>AOR</td>
+      <td>AT&amp;CD</td>
+      <td>AJ</td>
+    </tr>
+    <tr>
+      <td>Wednesday</td>
+      <td>AJ</td>
+      <td>CN</td>
+      <td>TT</td>
+      <td>Sports</td>
+      <td colspan="4">CN Lab (R&amp;D Project Lab)</td>
+    </tr>
+    <tr>
+      <td>Thursday</td>
+      <td>Communication Skills</td>
+      <td>AOR</td>
+      <td>AT&amp;CD</td>
+      <td>AJ</td>
+      <td>CN</td>
+      <td>MATHS</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Friday</td>
+      <td>DWDM</td>
+      <td>CN</td>
+      <td colspan="2">UI Lab (R&amp;D Project Lab)</td>
+      <td colspan="2">Aptitude</td>
+   <td></td>
+    </tr>
+    <tr>
+      <td>Saturday</td>
+      <td>AOR</td>
+      <td>FST</td>
+      <td colspan="2">FSD 1 Lab (IT Computer Lab)</td>
+      <td>DWDM</td>
+      <td>AT&amp;CD</td>
+      <td></td>
+    </tr>
+  </table>
+</body>
+</html>
+Output:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Exp:2b										Date:
+Working of Tables - Timetable
+Aim: To Create a HTML program, to explain the working of tables by preparing a timetable. 
+Description:
+  Tables in HTML are used to display data in a structured format using rows and columns.
+  The <table> tag defines a table, and inside it we use <tr> (table row), <th> (table header), and <td> (table data).
+  Attributes like border, cellspacing, and cellpadding help to improve the table's appearance:
+* border → sets the border thickness of the table and cells.
+* cellspacing → controls the space between table cells.
+* cellpadding → controls the space inside a cell (padding between text and cell border).
+  The <caption> tag is used to provide a title or heading for the table, which appears at the top.
+  Rowspan and colspan attributes are used:
+* rowspan → merges cells vertically across multiple rows.
+* colspan → merges cells horizontally across multiple columns.
+  In this program, we prepare a college timetable where:
+* Days are represented in rows.
+* Periods are represented in columns.
+* Break and Lunch times use rowspan (same across multiple days).
+* Labs and special sessions use colspan to extend across multiple periods.
+  This program demonstrates the practical use of tables in HTML for organizing structured information like timetables.
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Working of Tables - Timetable</title>
+</head>
+<body>
+  <table border="2" cellspacing="5" cellpadding="8" align="center">
+    <caption><b>III IT B.Tech Timetable</b></caption>
+    <tr>
+      <th>Day / Period</th>
+      <th>09:00 - 10:00</th>
+      <th>10:00 - 11:00</th>
+      <th>11:00 - 11:10</th>
+      <th>11:10 - 12:10</th>
+      <th>12:10 - 01:10</th>
+      <th>01:10 - 02:10</th>
+      <th>02:10 - 03:10</th>
+      <th>03:10 - 04:30</th>
+    </tr>
+    <tr>
+      <td>Monday</td>
+      <td>AT&amp;CD</td>
+      <td>DWDM</td>
+      <td rowspan="6">Break</td>
+      <td>AOR</td>
+      <td>AJ</td>
+      <td rowspan="6">Lunch</td>
+      <td>AJ Lab (R&amp;D Project Lab)</td>
+      <td>AJ</td>
+    </tr>
+    <tr>
+      <td>Tuesday</td>
+      <td>CN</td>
+      <td>TPL</td>
+      <td>DWDM</td>
+      <td>AOR</td>
+      <td>AT&amp;CD</td>
+      <td>AJ</td>
+    </tr>
+    <tr>
+      <td>Wednesday</td>
+      <td>AJ</td>
+      <td>CN</td>
+      <td>TT</td>
+      <td>Sports</td>
+      <td colspan="3">CN Lab (R&amp;D Project Lab)</td>
+    </tr>
+    <tr>
+      <td>Thursday</td>
+      <td>Communication Skills</td>
+      <td>AOR</td>
+      <td>AT&amp;CD</td>
+      <td>AJ</td>
+      <td>CN</td>
+      <td>MATHS</td>
+    </tr>
+    <tr>
+      <td>Friday</td>
+      <td>DWDM</td>
+      <td>CN</td>
+      <td colspan="2">UI Lab (R&amp;D Project Lab)</td>
+      <td colspan="2">Aptitude</td>
+    </tr>
+    <tr>
+      <td>Saturday</td>
+      <td>AOR</td>
+      <td>FST</td>
+      <td colspan="2">FSD 1 Lab (IT Computer Lab)</td>
+      <td>DWDM</td>
+      <td>AT&amp;CD</td>
+    </tr>
+  </table>
+</body>
+</html>
+Output:
+
+
+
+
+
+
+
+Exp:2c										Date:
+Working of Registration Form
+Aim:  To create an HTML program that demonstrates the working of forms by designing a Registration Form using different form elements.
+Description:
+  Form Tag (<form>)
+* Defines the start and end of the form.
+* Contains all the input elements.
+  Text Field (<input type="text">)
+* Used to accept normal text like Full Name.
+  Password Field (<input type="password">)
+* Hides the characters typed by the user for confidentiality.
+  Number Field (<input type="number">)
+* Allows entering numeric values like Age.
+* Attributes min and max restrict the valid range.
+  Date Field (<input type="date">)
+* Used for selecting the Date of Birth from a calendar picker.
+  Radio Buttons (<input type="radio">)
+* Allow the user to select only one option at a time (e.g., Gender).
+  Checkboxes (<input type="checkbox">)
+* Allow the user to select multiple options (e.g., Languages Known).
+  Drop-Down List (<select> and <option>)
+* Provides a list of predefined options to choose from (e.g., Department).
+  Text Area (<textarea>)
+* Used to enter multi-line text input (e.g., Address).
+  Buttons (<input type="submit">, <input type="reset">)
+* Submit button → sends the form data for processing.
+* Reset button → clears all fields and resets them to default values.
+  Table (<table>, <tr>, <td>)
+* Used for organizing the form neatly in rows and columns.
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registration Form</title>
+</head>
+<body>
+  <h2 align="center">Student Registration Form</h2>
+  <form>
+    <table border="2" cellspacing="1" cellpadding="10" align="center">
+
+      <tr>
+        <td>Full Name:</td>
+        <td><input type="text" name="fullname" required></td>
+      </tr>
+      <tr>
+        <td>Password:</td>
+        <td><input type="password" name="password" required></td>
+      </tr>
+      <tr>
+        <td>Age:</td>
+        <td><input type="number" name="age" min="18" max="60"></td>
+      </tr>
+      <tr>
+        <td>Date of Birth:</td>
+        <td><input type="date" name="dob"></td>
+      </tr>
+      <tr>
+        <td>Gender:</td>
+        <td>
+          <input type="radio" name="gender" value="male"> Male
+          <input type="radio" name="gender" value="female"> Female
+          <input type="radio" name="gender" value="other"> Other
+        </td>
+      </tr>
+      <tr>
+        <td>Languages Known:</td>
+        <td>
+          <input type="checkbox" name="lang" value="English"> English
+          <input type="checkbox" name="lang" value="Telugu"> Telugu
+          <input type="checkbox" name="lang" value="Hindi"> Hindi
+        </td>
+      </tr>
+      <tr>
+        <td>Department:</td>
+        <td>
+          <select name="dept">
+            <option value="IT">Information Technology</option>
+            <option value="CSE">Computer Science</option>
+            <option value="ECE">Electronics</option>
+            <option value="EEE">Electrical</option>
+            <option value="MECH">Mechanical</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td>Address:</td>
+        <td><textarea name="address" rows="4" cols="30"></textarea></td>
+      </tr>
+      <tr>
+        <td colspan="2" align="center">
+          <input type="submit" value="Submit">
+          <input type="reset" value="Reset">
+        </td>
+      </tr>
+    </table>
+  </form>
+</body>
+</html>
+Output:
+
+
+
+
+
+
+
+
+
+
+Exp:2d										Date:
+Working of Frames
+Aim: To Write a HTML program, to explain the working of frames, such that page is to be divided into 3 parts on either direction. (Note: first frame image, second frame paragraph, third frame hyperlink. And also make sure of using "no frame" attribute such that frames to be fixed).  
+Description:
+  Purpose of Frames
+* Frames in HTML allow dividing the browser window into multiple sections.
+* Each section (frame) can display a different HTML document at the same time.
+  Division of Page
+* The browser window is split into three parts (either horizontally or vertically).
+* Each frame is assigned a separate HTML file.
+  Frame Contents
+* First Frame → Displays an image (e.g., student's profile picture).
+* Second Frame → Displays a paragraph (about the students or project).
+* Third Frame → Displays hyperlinks (to profiles, extra pages, or resources).
+  Attributes Used
+* <frameset> → Defines the structure of frames (rows/columns).
+* <frame> → Defines each individual frame with attributes like src, name, etc.
+* noresize → Ensures the frame size is fixed and cannot be adjusted by the user.
+* <noframes> → Provides fallback content for browsers that do not support frames.
+  Working
+* The image, paragraph, and hyperlink are all loaded in their respective frames simultaneously.
+* Clicking on hyperlinks in the third frame can target and display content in other frames if desired.
+  Result
+* The page demonstrates the working of frames, noframe attribute, and content division in HTML.
+Program:
+index.html:
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Frames Example</title>
+</head>
+<frameset cols="33%,34%,33%">
+  <frame src="frame1.html" name="imageFrame">
+  <frame src="frame2.html" name="paraFrame">
+  <frame src="frame3.html" name="linkFrame">
+</frameset>
+</html>
+
+frame1.html:
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Image Frame</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #f0f8ff;
+    }
+    img {
+      border: 3px solid #333;
+      border-radius: 10px;
+      margin: 10px;
+      width: 120px;
+      height: 120px;
+    }
+    h3 {
+      color: darkblue;
+    }
+  </style>
+</head>
+<body>
+  <h3>Profile Images</h3>
+  <div>
+    <img src="tarun.jpeg" alt="Tarun">
+    <img src="pushpa.jpeg" alt="Pushpa Raj">
+    <img src="nuthan.jpeg" alt="Nuthan Raju">
+    <img src="teja.jpeg" alt="Sai Teja">
+  </div>
+</body>
+</html>
+
+frame2.html:
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Paragraph Frame</title>
+  <style>
+    body {
+      font-family: Verdana, sans-serif;
+      background: #fffbea;
+      padding: 15px;
+      line-height: 1.6;
+    }
+    h3 {
+      text-align: center;
+      color: darkgreen;
+    }
+    p {
+      font-size: 14px;
+      color: #444;
+      text-align: justify;
+    }
+  </style>
+</head>
+<body>
+  <h3>About Us</h3>
+  <p>
+    We are a group of four students currently pursuing our <b>B.Tech in Information Technology</b>.  
+    Our team members include:
+  </p>
+  <p>
+    <b>Tarun</b> - Enthusiastic learner with strong interest in web development and problem solving.  
+    <br>
+    <b>Pushpa Raj</b> - Focused on database systems and backend technologies, always eager to explore new tools.  
+    <br>
+    <b>Nuthan Raju</b> - Passionate about software engineering concepts and enjoys working on collaborative projects.  
+    <br>
+    <b>Sai Teja</b> - Interested in networking and security, with a keen eye for practical implementation.
+  </p>
+  <p>
+    Together, we are learning and building skills in the IT field while working on academic projects and practicing real-world applications.  
+    This project demonstrates the usage of <b>HTML frames</b> to display images, information, and hyperlinks in a structured layout.
+  </p>
+</body>
+</html>
+
+
+
+frame3.html:
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Links Frame</title>
+  <style>
+    body {
+      font-family: Georgia, serif;
+      background: #f5f5f5;
+      text-align: center;
+    }
+    h3 {
+      color: maroon;
+    }
+    ul {
+      list-style-type: none;
+      padding: 0;
+    }
+    li {
+      margin: 10px 0;
+    }
+    a {
+      text-decoration: none;
+      color: darkblue;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    a:hover {
+      color: orange;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+  <h3>Linkedin Profiles</h3>
+  <ul>
+    <li><a href="https://www.linkedin.com/in/tarun-gude98/" target="_blank">Tarun</a></li>
+    <li><a href="https://www.linkedin.com/in/nuthanaraju-annamreddy-7416912a0/" target="_blank">Pushpa Raj</a></li>
+    <li><a href="https://www.linkedin.com/in/nuthanaraju-annamreddy-7416912a0/" target="_blank">Nuthan Raju</a></li>
+    <li><a href="https://www.linkedin.com/in/koppurothi-saiteja-a28a49357/" target="_blank">Sai Teja</a></li>
+  </ul></body></html>
+Output:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Exp:3a										Date:
+Working of HTML Tags
+Aim: To Create HTML program, that makes use of <article>, <aside>, <figure>, <figcaption>,<footer>, <header>, <main>, <nav>, <section>, <div>, <span> tags.
+Description:
+  <header> → Defines the top section.
+  <nav> → Provides navigation links.
+  <main> → Defines the main content.
+  <article> → Represents an independent piece of content.
+  <aside> → Represents side content or advertisements.
+  <section> → Groups related content.
+  <figure> & <figcaption> → Used for images with captions.
+  <div> → Generic container for content.
+  <span> → Inline styling for specific text.
+  <footer> → Defines the bottom section of the page.
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Working of Tags </title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f9f9f9;
+    }
+    header, footer {
+      text-align: center;
+      padding: 15px;
+      background-color: #4CAF50;
+      color: rgb(82, 57, 57);
+    }
+    nav {
+      background: #333;
+      padding: 10px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+    }
+    nav a:hover {
+      color: yellow;
+    }
+    main {
+      display: flex;
+      margin: 20px;
+    }
+    article {
+      flex: 3;
+      padding: 15px;
+      background: white;
+      margin-right: 20px;
+      border-radius: 8px;
+    }
+    aside {
+      flex: 1;
+      padding: 15px;
+      background: #f1f1f1;
+      border-radius: 8px;
+    }
+    section {
+      margin: 20px;
+      padding: 15px;
+      background: #fff;
+      border-radius: 8px;
+    }
+    figure {
+      text-align: center;
+    }
+    figcaption {
+      font-style: italic;
+      color: #555;
+    }
+    .highlight {
+      color: red;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Experiment 3: HTML5 Semantic Tags</h1>
+    <p>Understanding HTML structure and CSS types</p>
+  </header>
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="artical.html">Articles</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <main>
+    <article>
+      <h2>About Semantic HTML</h2>
+      <p>Semantic HTML provides <span class="highlight">meaning</span> to web content. 
+      It improves accessibility, SEO, and readability.</p>
+    </article>
+    <aside>
+      <h3>Related Links</h3>
+      <ul>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML">MDN HTML</a></li>
+        <li><a href="https://www.w3schools.com/html/">W3Schools HTML</a></li>
+      </ul>
+    </aside>
+  </main>
+  <section>
+    <h2>Example with Figure</h2>
+    <figure>
+      <img src="images.jpg" alt="HTML Example" width="300" height="200" style="border-radius:10px;"> <!-- Inline CSS -->
+      <figcaption>Figure: HTML Document Example</figcaption>
+    </figure>
+  </section>
+  <div>
+    <h2>Extra Notes</h2>
+    <p>Div is a generic container, while <span style="color:blue; font-weight:bold;">span</span> is used for inline text styling.</p>
+  </div>
+  <footer>
+    <p>&copy; 2025 | Designed using HTML5 & CSS</p>
+  </footer>
+</body>
+</html>
+
+
+
+
+
+
+
+Output:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Exp:3b										Date:
+Working of Embedding Audio and Video
+Aim: To Implement a HTML program, to embed audio and video into HTML web page.
+Description:
+  Audio Embedding
+* The <audio> tag is used to embed sound content.
+* It supports attributes like controls, autoplay, loop, muted.
+  Video Embedding
+* The <video> tag is used to embed video content.
+* It supports attributes like controls, autoplay, loop, poster, muted, and width/height.
+  Source Tag
+* Both <audio> and <video> use the <source> tag to specify different file formats (.mp3, .ogg, .mp4, .webm).
+  Fallback Content
+* Text is displayed inside <audio> or <video> tags if the browser does not support media.
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Embedding Audio and Video</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-color: #f9f9f9;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      color: #2c3e50;
+    }
+    p {
+      color: #555;
+      font-size: 18px;
+    }
+    audio, video {
+      margin: 20px 0;
+      border: 3px solid #333;
+      border-radius: 8px;
+      box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+    }
+    h2 {
+      color: #34495e;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Embedding Audio and Video</h1>
+  <p>This page demonstrates how to embed audio and video in HTML5.</p>
+  <h2>Audio Example</h2>
+  <audio controls>
+    <source src="audio.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+  <h2>Video Example</h2>
+  <video width="500" height="300" controls>
+    <source src="video.mp4" type="video/mp4">
+    Your browser does not support the video element.
+  </video>
+</body>
+</html>
+
+Output:
+
+
+
+Exp:3c										Date:
+Types of CSS
+Aim: To Implement a program to apply different types (or levels of styles or style specification formats) - inline, internal, external styles to HTML elements. (identify selector, property and value).
+Description:
+  Inline CSS
+* Written inside the HTML tag using the style attribute.
+* Example: <p style="color:blue;">Hello</p>
+* Selector: element (p), Property: color, Value: blue.
+  Internal CSS
+* Written inside the <style> tag within the <head>.
+* Example:
+* h1 { color: red; }
+* Selector: h1, Property: color, Value: red.
+  External CSS
+* Written in a separate .css file and linked using <link rel="stylesheet" href="styles.css">.
+* Example in styles.css:
+* body { background-color: #f9f9f9; }
+* Selector: body, Property: background-color, Value: #f9f9f9.
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Types of CSS</title>
+  <style>
+    h1 {
+      color: darkred;
+      text-align: center;
+    }
+    p {
+      font-size: 18px;
+      color: green;
+    }
+    .internal-class {
+      background-color: lightyellow;
+      padding: 10px;
+      border: 2px solid orange;
+    }
+  </style>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1 style="color:blue; font-family:Arial;">This is Inline CSS Example</h1>
+  <p style="color:purple; font-size:20px;">This paragraph is styled using inline CSS.</p>
+  <div class="internal-class">
+    <h1>This is Internal CSS Example</h1>
+    <p>This paragraph is styled using internal CSS.</p>
+  </div>
+  <div class="external-class">
+    <h1>This is External CSS Example</h1>
+    <p>This paragraph is styled using external CSS.</p>
+  </div>
+</body>
+</html>
+External.css:
+body {
+  background-color: #f0f8ff;
+  font-family: Verdana, sans-serif;
+}
+.external-class {
+  background-color: #e0ffff;
+  border: 2px solid blue;
+  padding: 10px;
+}
+.external-class h1 {
+  color: darkblue;
+}
+.external-class p {
+  color: navy;
+}
+Output:
+
+Exp:4a										Date:
+Working of Selector Forms
+Aim: To Create a program to apply different types of selector forms
+I. Simple selector (element, id, class, group, universal)
+II. Combinator selector (descendant, child, adjacent sibling, general sibling)
+III. Pseudo-class selector
+IV. Pseudo-element selector
+V. Attribute selector
+Description:
+1. Simple Selector
+o Element selector: p { color: blue; }
+o ID selector: #unique { color: red; }
+o Class selector: .highlight { background: yellow; }
+o Group selector: h1, h2 { text-align: center; }
+o Universal selector: * { font-family: Arial; }
+2. Combinator Selector
+o Descendant selector: div p { color: green; }
+o Child selector: div > p { color: orange; }
+o Adjacent sibling: h1 + p { color: purple; }
+o General sibling: h1 ~ p { font-style: italic; }
+3. Pseudo-Class Selector
+o a:hover { color: red; }
+o p:first-child { font-weight: bold; }
+o input:focus { border: 2px solid blue; }
+4. Pseudo-Element Selector
+o p::first-letter { font-size: 24px; color: red; }
+o p::after { content: " Done"; }
+5. Attribute Selector
+o input[type="text"] { background-color: lightyellow; }
+o a[target="_blank"] { color: green; }
+
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Selectors</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+    h1, h2 {
+      text-align: center;
+      color: #004466;
+    }
+    section {
+      background: #ffffff;
+      padding: 15px;
+      margin: 20px auto;
+      border-radius: 8px;
+      border: 1px solid #ddd;
+      max-width: 900px;
+      box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+    }
+    p {
+      padding: 5px;
+    }
+    /* --- Simple Selectors --- */
+    p { color: #0066cc; }                     /* element selector */
+    #unique { color: #cc0000; font-weight: bold; } /* ID selector */
+    .highlight { background: #fffd9c; padding: 5px; } /* Class selector */
+    h1, h2 { text-transform: uppercase; }     /* Group selector */
+    * { font-family: Verdana, sans-serif; }   /* Universal selector */
+    /* --- Combinator Selectors --- */
+    div p { color: green; }                   /* descendant */
+    div + p { color: purple; font-style: italic; } /* adjacent sibling */
+    h1 ~ p { font-style: italic; }            /* general sibling */
+    /* --- Pseudo-Class Selectors --- */
+    a {
+      text-decoration: none;
+      color: #004466;
+      font-weight: bold;
+    }
+    a:hover { color: red; }                   /* hover effect */
+    p:first-child { font-weight: bold; }      /* first-child */
+    input:focus { border: 2px solid #0066cc; background: #eef6ff; } /* focus */
+    /* --- Pseudo-Element Selectors --- */
+    p::first-letter {
+      font-size: 24px;
+      color: #cc0000;
+      font-weight: bold;
+    }
+    p::after {
+      content: " Done";
+      color: green;
+    }
+    /* --- Attribute Selectors --- */
+    input[type="text"] {
+      background-color: #fff8dc;
+      border: 1px solid #ccc;
+      padding: 5px;
+      margin: 5px 0;
+      border-radius: 4px;
+    }
+    a[target="_blank"] {
+      color: darkgreen;
+    }
+    .example-box {
+      margin: 10px 0;
+      padding: 10px;
+      border-left: 5px solid #004466;
+      background: #f2f8fa;
+    }
+  </style>
+</head>
+<body>
+  <h1>CSS Selector Examples</h1>
+  <section>
+    <h2>1. Simple Selectors</h2>
+    <div class="example-box">
+      <p>This is a normal paragraph styled with <b>element selector</b>.</p>
+      <p id="unique">This paragraph uses an <b>ID selector</b>.</p>
+      <p class="highlight">This paragraph uses a <b>class selector</b>.</p>
+</div>
+  </section>
+  <section>
+    <h2>2. Combinator Selectors</h2>
+    <div class="example-box">
+      <div>
+        <p>This paragraph is inside a div (descendant).</p>
+        <p>This is also inside div (child selector).</p>
+      </div>
+      <h1>Heading Example</h1>
+      <p>Paragraph right after h1 (adjacent sibling).</p>
+      <p>Another paragraph after h1 (general sibling).</p>
+    </div>
+  </section>
+  <section>
+    <h2>3. Pseudo-Class Selectors</h2>
+    <div class="example-box">
+      <a href="#" target="_blank">Hover over this link</a><br>
+      <p>This is the first child paragraph.</p>
+      <input type="text" placeholder="Focus me">
+    </div>
+  </section>
+  <section>
+    <h2>4. Pseudo-Element Selectors</h2>
+    <div class="example-box">
+      <p>First letter styled and checkmark added after.</p>
+    </div>
+  </section>
+  <section>
+    <h2>5. Attribute Selectors</h2>
+    <div class="example-box">
+      <input type="text" placeholder="Text input">
+      <input type="password" placeholder="Password input"><br>
+      <a href="https://example.com" target="_blank">External link</a><br>
+      <a href="https://example.com">Normal link</a>
+    </div>
+  </section>
+</body>
+</html>
+Output:
+
+Exp:5a										Date:
+Working of Various ways You can Reference a Color in CSS
+Aim: To create a program to demonstrate the various ways you can reference a color in CSS.
+Description:
+1. Named Colors
+o CSS provides 140+ predefined color names (e.g., red, blue, green).
+o Example: color: red;
+2. Hexadecimal Colors
+o Represented as a six-digit code (#RRGGBB).
+o Example: #ff0000 represents red, #1e90ff represents DodgerBlue.
+3. RGB Colors
+o Uses the rgb(red, green, blue) format.
+o Each value ranges from 0-255.
+o Example: rgb(34,139,34) gives ForestGreen.
+4. RGBA Colors
+o Extends RGB with an alpha channel (opacity).
+o Values range from 0.0 (fully transparent) to 1.0 (fully opaque).
+o Example: rgba(255,165,0,0.7) gives a semi-transparent orange.
+5. HSL Colors
+o Uses Hue (0-360), Saturation (0%-100%), Lightness (0%-100%).
+o Example: hsl(300, 76%, 72%) produces Orchid color.
+6. HSLA Colors
+o Similar to HSL but includes alpha channel for transparency.
+o Example: hsla(200,100%,50%,0.5) gives a semi-transparent cyan.
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title> Colors</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      margin: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #004466;
+    }
+    .color-box {
+      margin: 10px 0;
+      padding: 15px;
+      border-radius: 8px;
+      color: white;
+      font-weight: bold;
+    }
+    /* Different ways of specifying colors */
+    .named { background-color: red; }
+    .hex { background-color: #1e90ff; }     /* DodgerBlue */
+    .rgb { background-color: rgb(34, 139, 34); } /* ForestGreen */
+    .rgba { background-color: rgba(255, 165, 0, 0.7); } /* Semi-transparent orange */
+    .hsl { background-color: hsl(300, 76%, 72%); }  /* Orchid */
+    .hsla { background-color: hsla(200, 100%, 50%, 0.5); } /* Semi-transparent cyan */
+  </style>
+</head>
+<body>
+  <h1>Different Ways to Reference Colors in CSS</h1>
+  <div class="color-box named">This uses a <b>Named Color</b> -> red</div>
+  <div class="color-box hex">This uses a <b>Hexadecimal Color</b> -> #1e90ff</div>
+  <div class="color-box rgb">This uses an <b>RGB Color</b> -> rgb(34,139,34)</div>
+  <div class="color-box rgba">This uses an <b>RGBA Color</b> -> rgba(255,165,0,0.7)</div>
+  <div class="color-box hsl">This uses an <b>HSL Color</b> -> hsl(300,76%,72%)</div>
+  <div class="color-box hsla">This uses an <b>HSLA Color</b> -> hsla(200,100%,50%,0.5)</div>
+</body>
+</html>
+Output:
+
+
+Exp:5b									Date:
+Working of Background Image Properties with Fixed Position and Transformation
+Aim: To Implement CSS rule that places a background image halfway down the page, tilting it horizontally. The image should remain in place when the user scrolls up or down.
+Description:
+  The ::before pseudo-element of the <body> is used to insert the background image.
+  The property position: fixed; ensures that the image remains in place even when scrolling up or down.
+  The property top: 50%; places the image vertically in the middle of the page.
+  The property left: 50%; and transform: translate(-50%, -50%) centers the image.
+  The property transform: rotate(180deg); tilts the image horizontally (flipping it upside down).
+  The property z-index: -1; places the image behind the text so content is visible.
+  The property opacity: 0.2; makes the image act like a watermark, so text is easy to read.
+
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tilted Fixed Background</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 2rem;
+      background-color: #f9f9f9;
+    }
+    /* Background image halfway down the page, fixed & tilted */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 50%;        
+      left: 50%;       
+      transform: translate(-50%, -50%) rotate(180deg); 
+      width: 600px;
+      height: 400px;
+      background-image: url("https://picsum.photos/800/600");
+      background-size: cover;
+      background-position: center;
+      opacity: 0.2;    
+      pointer-events: none;
+      z-index: -1;      
+    }
+  </style>
+</head>
+<body>
+  <h1>Tilted Fixed Background Image</h1>
+  <p>
+    This example demonstrates how to place a background image halfway down the page, 
+    tilt it horizontally, and keep it fixed while scrolling.
+  </p>
+  <p style="height: 1200px;">
+    Scroll down to see that the tilted image remains in place 
+    while the page content moves.
+  </p>
+</body>
+</html>
+Output:
+
+
+
+
+
+
+
+Exp:5c									Date:
+Working of Font and Text Properties
+Aim: To Implement a program using the following terms related to CSS font and text:
+i. font-size ii. font-weight iii. font-style
+iv. text-decoration v. text-transformation vi. text-alignment
+Description:
+  font-size - Used to control the size of the text (e.g., 24px, 2em).
+  font-weight - Specifies the thickness of the text (e.g., normal, bold, lighter, numeric values like 100-900).
+  font-style - Defines the style of the text such as normal, italic, or oblique.
+  text-decoration - Adds decorative lines to text like underline, overline, line-through, or none.
+  text-transform - Controls the capitalization of text (uppercase, lowercase, capitalize).
+  text-align - Aligns the text within its container (left, right, center, justify).
+
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Working of Font and Text Properties</title>
+  <style>
+    /* i. font-size */
+    .size {
+      font-size: 24px;
+      color: darkblue;
+    }
+    /* ii. font-weight */
+    .weight {
+      font-weight: bold;
+      color: darkgreen;
+    }
+    /* iii. font-style */
+    .style {
+      font-style: italic;
+      color: brown;
+    }
+    /* iv. text-decoration */
+    .decoration {
+      text-decoration: underline overline;
+      color: purple;
+    }
+    /* v. text-transform */
+    .transform {
+      text-transform: uppercase;
+      color: darkred;
+    }
+    /* vi. text-align */
+    .align {
+      text-align: center;
+      font-size: 20px;
+      color: teal;
+    }
+  </style>
+</head>
+<body>
+  <h1>Working of CSS Font and Text Properties</h1>
+  <p class="size">This text shows <b>font-size</b> property.</p>
+  <p class="weight">This text shows <b>font-weight</b> property.</p>
+  <p class="style">This text shows <b>font-style</b> property.</p>
+  <p class="decoration">This text shows <b>text-decoration</b> property.</p>
+  <p class="transform">This text shows <b>text-transform</b> property.</p>
+  <p class="align">This text shows <b>text-align</b> property.</p>
+</body>
+</html>
+Output:
+
+Exp:5d									Date:
+Working of CSS Box Models
+Aim: To create a program, to explain the importance of CSS Box model using
+i. Content ii. Border iii. Margin iv. padding
+Description:
+  Content - The actual text, image, or other data inside the element.
+  Padding - The transparent area around the content, inside the border. It increases the clickable or viewable space without changing content size.
+  Border - A line (solid, dashed, etc.) that wraps around the content + padding.
+  Margin - The space outside the border, creating distance between this element and others.
+
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Experiment: CSS Box Model</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+    .box {
+      width: 250px;
+      margin: 40px auto;
+      padding: 20px;                /* Padding: space inside border */
+      border: 5px solid #0077b6;    /* Border around content + padding */
+      background-color: #90e0ef;    /* Content background */
+      text-align: center;
+    }
+    .labels {
+      margin-top: 30px;
+      padding: 15px;
+      background: #caf0f8;
+      border: 2px dashed #0077b6;
+    }
+  </style>
+</head>
+<body>
+  <h1>CSS Box Model Example</h1>
+  <div class="box">
+    <p><strong>Content</strong> - This is the text inside the box.</p>
+  </div>
+  <div class="labels">
+    <p><strong>Padding</strong> - Space between content and border.</p>
+    <p><strong>Border</strong> - Surrounds the padding and content.</p>
+    <p><strong>Margin</strong> - Space outside the border (gap between boxes).</p>
+  </div>
+</body>
+</html>
+
+Output:
+
+
+
+
+
+
+Exp:6a										Date:
+
+Working of Internal and External JavaScript
+
+Aim: To Create a program to embed internal and external JavaScript in a web page.
+
+Description:
+  Internal JavaScript
+* Written inside the <script>...</script> tag within the HTML file (usually inside <head> or <body>).
+* Best for small scripts and testing.
+* Example:
+* <script>
+*   alert("Hello, this is internal JS!");
+* </script>
+  External JavaScript
+* Stored in a separate .js file and linked using the <script src="..."></script> tag.
+* Keeps HTML and JavaScript code separate → improves readability, maintainability, and reusability.
+* Example:
+<script src="script.js"></script>
+
+Program:
+index.html:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript Example</title>
+    <!-- Internal JavaScript -->
+    <script>
+        function internalFunction() {
+            alert("This is an Internal JavaScript function!");
+        }
+    </script>
+</head>
+<body>
+    <h1>JavaScript Embedding Example</h1>
+    <p>Click the buttons below to run internal and external JavaScript functions.</p>
+    <button onclick="internalFunction()">Run Internal JavaScript</button>
+    <br><br>
+    <button onclick="externalFunction()">Run External JavaScript</button>
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
+script.js:
+function externalFunction() {
+    alert("This is an External JavaScript function!");
+}
+
+Output:
+
+
+
+
+
+
+
+
+Exp:6b										Date:
+
+Working of Different Ways for Displaying Output
+
+Aim: To Implement a program to explain the different ways for displaying output.
+
+Description:
+  alert()
+* Displays output in a pop-up dialog box.
+* Best used for testing or notifying users.
+  console.log()
+* Prints output in the browser's console (F12 → Console tab).
+* Commonly used by developers for debugging.
+  document.write()
+* Directly writes content into the HTML document.
+* Overwrites the entire document if used after page load.
+  innerHTML
+* Updates the content of a specific HTML element dynamically.
+* Most commonly used method in modern web applications.
+
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Different Ways to Display Output</title>
+  <style>
+    body {  text-align: center; background: #f0f8ff; }
+    button { margin: 8px; padding: 8px 16px; font-size: 14px; background: lightblue; color: black; border: none; border-radius: 5px; cursor: pointer; }
+    button:hover { background: darkslategray; }
+    #outputDiv { margin-top: 15px; padding: 10px; border: 1px solid #333; background: #fffacd; }
+  </style>
+</head>
+<body>
+  <h1>JS Output Methods</h1>
+  <button onclick="useAlert()">alert()</button>
+  <button onclick="useConsole()">console.log()</button>
+  <button onclick="useDocumentWrite()">document.write()</button>
+  <button onclick="useInnerHTML()">innerHTML</button>
+  <div id="outputDiv">Output will appear here (innerHTML).</div>
+  <script>
+    function useAlert() { alert("Output using alert()"); }
+    function useConsole() { console.log("Output using console.log()"); alert("Check Console in Inspect"); }
+    function useDocumentWrite() { document.write("<h2>Output using document.write()</h2>"); }
+    function useInnerHTML() { document.getElementById("outputDiv").innerHTML = "Output using innerHTML"; }
+  </script>
+</body>
+</html>
+
+Output:
+
+
+
+
+
+
+
+
+
+Exp:6c										Date:
+
+Working of Different Ways for Taking Input
+
+Aim:      To Create a program to explain the different ways for taking input.
+
+Description:
+1. Prompt Box (prompt())
+* JavaScript provides the prompt() method to display a dialog box where the user can enter some input.
+* Example:
+let name = prompt("Enter your name:");
+* The entered value can be stored in a variable and used in the program.
+
+2. Input Box with HTML (<input> + JS)
+* HTML <input> elements allow users to type data directly on the webpage.
+* Using JavaScript's .value property, the entered data can be accessed.
+* Example:
+let value = document.getElementById("textInput").value;
+
+3. HTML Form (<form>)
+* Forms are used to collect structured input (like text, email, password, etc.).
+* By capturing the onsubmit event in JavaScript, we can fetch the entered data without refreshing the page.
+* Example:
+function takeFormInput(event) {
+  event.preventDefault();
+  let value = document.getElementById("formInput").value;
+}
+
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Different Input Methods</title>
+  <style>
+    body { font-family: 'Times New Roman', Times, serif; text-align: center; background: #f0f8ff; }
+    input, button { margin: 8px; padding: 6px; font-size: 14px; }
+    .output { margin: 10px auto; padding: 10px; width: 50%; border: 1px solid #333;border-radius: 10px; background: #fffacd; }
+  </style>
+</head>
+<body>
+  <h1>Different Input Methods in JavaScript</h1>
+  <!-- 1. Prompt -->
+  <button onclick="takePrompt()">Use Prompt()</button>
+  <div id="promptOutput" class="output">Prompt Output will appear here.</div>
+  <!-- 2. Input Box -->
+  <input type="text" id="textInput" placeholder="Enter something in Input Box">
+  <button onclick="takeInputBox()">Get Input Box Value</button>
+  <div id="inputBoxOutput" class="output">Input Box Output will appear here.</div>
+  <!-- 3. Form -->
+  <form onsubmit="takeFormInput(event)">
+    <input type="text" id="formInput" placeholder="Enter Form Value">
+    <button type="submit">Submit Form</button>
+  </form>
+  <div id="formOutput" class="output">Form Output will appear here.</div>
+  <script>
+    // 1. Prompt
+    function takePrompt() {
+      let name = prompt("Enter your name:");
+      document.getElementById("promptOutput").innerHTML = "Prompt Input: " + name;
+    }
+    // 2. Input Box
+    function takeInputBox() {
+      let value = document.getElementById("textInput").value;
+      document.getElementById("inputBoxOutput").innerHTML = "Input Box Value: " + value;
+    }
+    // 3. Form
+    function takeFormInput(event) {
+      event.preventDefault(); 
+      let value = document.getElementById("formInput").value;
+      document.getElementById("formOutput").innerHTML = "Form Input Value: " + value;
+    }
+  </script>
+</body>
+</html>
+
+Output:
+
+Exp:6d									Date:
+
+Working of Voter Can Vote or Not Using JavaScript prompt()
+
+Aim: To Implement a webpage which uses prompt dialogue box to ask a voter for his name and age.Display the information in table format along with either the voter can vote or not.
+
+Description:
+  Prompt Dialog for Input:
+* The program uses prompt() to ask the user for their name and age.
+* Example:
+let name = prompt("Enter your name:");
+let age = prompt("Enter your age:");
+  Processing Input:
+* The age entered is converted to a number using parseInt().
+* The program checks the voting eligibility:
+let status = (age >= 18) ? "Eligible to Vote" : "Not Eligible to Vote";
+  Displaying Output:
+* A table is created in HTML with three columns: Name, Age, Status.
+* The values entered by the user and the eligibility status are displayed dynamically using innerHTML.
+* Example:
+document.getElementById("voterName").innerHTML = name;
+document.getElementById("voterAge").innerHTML = age;
+      document.getElementById("voterStatus").innerHTML = status;
+      
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Voter Eligibility Check</title>
+  <style>
+    body {
+      font-family: 'Times New Roman', Times, serif;
+      text-align: center;
+      background: lightgrey;
+    }
+    table {
+      margin: 20px auto;
+      border-collapse: collapse;
+      width: 50%;
+      background: lightblue;
+    }
+    th, td {
+      border: 1px solid black;
+      padding: 10px;
+      font-size: 16px;
+    }
+    th {
+      background: lightcyan;
+    }
+  </style>
+</head>
+<body>
+  <h1>Voter Information</h1>
+  <table>
+    <tr>
+      <th>Name</th>
+      <th>Age</th>
+      <th>Status</th>
+    </tr>
+    <tr>
+      <td id="voterName"></td>
+      <td id="voterAge"></td>
+      <td id="voterStatus"></td>
+    </tr>
+  </table>
+  <script> 
+    let name = prompt("Enter your name:");
+    let age = prompt("Enter your age:");
+    age = parseInt(age);
+    let status = (age >= 18) ? "Eligible to Vote" : "Not Eligible to Vote ";
+    document.getElementById("voterName").innerHTML = name;
+    document.getElementById("voterAge").innerHTML = age;
+    document.getElementById("voterStatus").innerHTML = status;
+  </script>
+</body>
+</html>
+
+Output:
+
+Exp:7a										Date:
+
+Working of Document Object Properties and Methods.
+
+Aim: To Implement a program using document object properties and methods.
+
+Description:
+The Document Object Model (DOM) in JavaScript represents the structure of a web page. The document object is the root of the DOM, and it provides properties (to access information about the page) and methods (to manipulate or retrieve elements).
+A program using document object properties and methods typically involves:
+1. Accessing properties like:
+o document.title → Gets/sets the page title.
+o document.URL → Shows the current page URL.
+o document.lastModified → Shows when the document was last changed.
+o document.forms, document.images, document.links → Collections of page elements.
+2. Using methods to interact with elements:
+o document.getElementById("id") → Selects an element by ID.
+o document.getElementsByTagName("tag") → Selects elements by tag name.
+o document.write() → Writes content directly to the page.
+o document.querySelector() → Selects the first element that matches a CSS selector.
+
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Document Object Example</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; margin: 20px; background: #f4f4f4; }
+    button { padding: 10px 20px; margin: 10px; cursor: pointer; border: none; border-radius: 5px; }
+    button:hover { background-color: #0077cc; color: white; transition: 0.3s; }
+    #info { margin-top: 20px; text-align: left; background: #fff; padding: 10px; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <h1 id="heading">Document Object Demo</h1>
+  <button onclick="changeTitle()">Change Title</button>
+  <button onclick="changeBg()">Change Background</button>
+  <button onclick="addParagraph()">Add Paragraph</button>
+  <button onclick="showInfo()">Show Document Info</button>
+  <div id="output"></div>
+  <div id="info"></div>
+  <script>
+    // Method 1: Change the document title
+    function changeTitle() {
+      document.title = "New Dynamic Title!";
+      document.getElementById("heading").innerText = "Title has been updated!";
+    }
+    // Method 2: Change background color
+    function changeBg() {
+      document.body.style.background = 
+        document.body.style.background === "lightyellow" ? "#f4f4f4" : "lightyellow";
+    }
+    // Method 3: Add a paragraph dynamically
+    function addParagraph() {
+      let p = document.createElement("p");
+      p.innerText = "This is a new paragraph added using document.createElement().";
+      document.getElementById("output").appendChild(p);
+    }
+    // Method 4: Show document properties
+    function showInfo() {
+      let info = `
+        <b>Document Title:</b> ${document.title}<br>
+        <b>URL:</b> ${document.URL}<br>
+        <b>Domain:</b> ${document.domain}<br>
+        <b>Last Modified:</b> ${document.lastModified}<br>`;
+      document.getElementById("info").innerHTML = info;
+    }
+  </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Output:
+
+
+
+
+
+
+
+
+
+
+
+
+
+Exp:7b										Date:
+
+Working of window Object Properties and Methods.
+
+Aim: To Implement a program using window object properties and methods.
+
+Description:
+The Window Object is the top-level object in the browser environment. It represents the browser window or tab that displays the webpage. All global JavaScript objects, functions, and variables automatically become members of the window object.
+* Properties give information about the window, such as:
+o window.innerHeight / window.innerWidth → Size of the window.
+o window.location → Current URL/location details.
+o window.navigator → Browser information.
+o window.screen → Screen resolution details.
+* Methods allow interaction with the window, such as:
+o window.alert("message") → Displays an alert box.
+o window.confirm("Are you sure?") → Shows a confirm dialog (OK/Cancel).
+o window.prompt("Enter name:") → Takes input from the user.
+o window.open("url") → Opens a new browser window or tab.
+o window.close() → Closes the current browser window.
+
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Window Object Example</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; margin: 20px; background: #eef2f3; }
+    button { padding: 10px 20px; margin: 8px; border: none; border-radius: 6px; cursor: pointer; }
+    button:hover { background: #0077cc; color: white; transition: 0.3s; }
+    #info { margin-top: 20px; text-align: left; background: #fff; padding: 10px; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <h1>Window Object Demo</h1>
+  <button onclick="openWin()">Open Window</button>
+  <button onclick="closeWin()">Close Window</button>
+  <button onclick="showSize()">Show Window Size</button>
+  <button onclick="showAlert()">Alert</button>
+  <button onclick="showConfirm()">Confirm</button>
+  <button onclick="showPrompt()">Prompt</button>
+  <button onclick="scrollWin()">Scroll Window</button>
+  <button onclick="startTimer()">Start Timer</button>
+  <button onclick="stopTimer()">Stop Timer</button>
+  <div id="info"></div>
+  <script>
+    let myWindow;
+    let timer;
+    // Open new window
+    function openWin() {
+      myWindow = window.open("", "myWindow", "width=400,height=300");
+      myWindow.document.write("<p>This is tarun's new window!</p>");
+    }
+    // Close window
+    function closeWin() {
+      if (myWindow) {
+        myWindow.close();
+      }
+    }
+    // Show window size
+    function showSize() {
+      document.getElementById("info").innerHTML = `
+        <b>Inner Width:</b> ${window.innerWidth}<br>
+        <b>Inner Height:</b> ${window.innerHeight}<br>
+        <b>Screen Width:</b> ${window.screen.width}<br>
+        <b>Screen Height:</b> ${window.screen.height}<br>`;
+    }
+    // Window alerts
+    function showAlert() {
+      window.alert("This is an alert box!");
+    }
+    function showConfirm() {
+      let result = window.confirm("Do you like JavaScript?");
+      document.getElementById("info").innerHTML = "Confirm Result: " + result;
+    }
+    function showPrompt() {
+      let name = window.prompt("Enter your name:");
+      document.getElementById("info").innerHTML = "Hello, " + name;
+    }
+    // Scroll window
+    function scrollWin() {
+      window.scrollBy(0, 1000); // scroll down by 100px
+    }
+    // Timer functions
+    function startTimer() {
+      timer = window.setInterval(() => {
+        document.getElementById("info").innerHTML = "Time: " + new Date().toLocaleTimeString();
+      }, 1000);
+    }
+    function stopTimer() {
+      window.clearInterval(timer);
+      document.getElementById("info").innerHTML = "Timer Stopped!";
+    }
+  </script>
+</body>
+</html>
+
+Output:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Exp:7c									Date:
+
+Working of Array Object Properties and Methods.
+
+Aim: To Implement a program using array object properties and methods. 
+
+Description: 
+In JavaScript, an Array is a special object used to store multiple values in a single variable. The Array object provides several properties (like length) and methods (like push(), pop(), shift(), unshift(), sort(), reverse(), slice(), splice(), etc.) that help in creating, modifying, and managing collections of data efficiently.
+This program demonstrates how to:
+* Create an array of elements.
+* Use array properties such as length.
+* Apply array methods like push(), pop(), sort(), reverse(), etc.
+* Display the results dynamically using JavaScript.
+By the end of the program, you will understand how arrays are manipulated using built-in methods, making data handling in JavaScript easier.
+
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Array Object Example</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f2f6f9; text-align: center; margin: 20px; }
+    button { padding: 10px 20px; margin: 8px; border: none; border-radius: 6px; cursor: pointer; background: #0077cc; color: white; }
+    button:hover { background: #005fa3; transition: 0.3s; }
+    #output { margin-top: 20px; background: #fff; padding: 15px; border-radius: 8px; text-align: left; }
+  </style>
+</head>
+<body>
+  <h1>Array Object Demo</h1>
+  <button onclick="showArray()">Original Array</button>
+  <button onclick="addElement()">Push (Add)</button>
+  <button onclick="removeElement()">Pop (Remove)</button>
+  <button onclick="shiftElement()">Shift (Remove First)</button>
+  <button onclick="unshiftElement()">Unshift (Add First)</button>
+  <button onclick="sortArray()">Sort</button>
+  <button onclick="reverseArray()">Reverse</button>
+  <button onclick="joinArray()">Join</button>
+  <button onclick="sliceArray()">Slice</button>
+  <button onclick="spliceArray()">Splice</button>
+  <div id="output"></div>
+  <script>
+    let fruits = ["Apple", "Banana", "Mango", "Orange"];
+    function showArray() {
+      document.getElementById("output").innerHTML = "<b>Array:</b> " + fruits + "<br><b>Length:</b> " + fruits.length;
+    }
+    function addElement() {
+      fruits.push("Grapes"); // add at end
+      showArray();
+    }
+    function removeElement() {
+      fruits.pop(); // remove last
+      showArray();
+    }
+    function shiftElement() {
+      fruits.shift(); // remove first
+      showArray();
+    }
+    function unshiftElement() {
+      fruits.unshift("Strawberry"); // add at first
+      showArray();
+    }
+    function sortArray() {
+      fruits.sort();
+      showArray();
+    }
+    function reverseArray() {
+      fruits.reverse();
+      showArray();
+    }
+    function joinArray() {
+      let result = fruits.join(" - ");
+      document.getElementById("output").innerHTML = "<b>Joined:</b> " + result;
+    }
+    function sliceArray() {
+      let result = fruits.slice(1, 3);
+      document.getElementById("output").innerHTML = "<b>Slice (1,3):</b> " + result;
+    }
+    function spliceArray() {
+      fruits.splice(2, 1, "Kiwi", "Pineapple"); }
+  </script>
+</body>
+</html>
+
+Output:
+
+
+
+
+
+
+
+
+
+
+Exp:7d									Date:
+
+Working of Math Object Properties and Methods.
+
+Aim: To Create a program using math object properties and methods.
+
+Description:
+In JavaScript, the Math object is a built-in object that provides mathematical constants and functions. Unlike other objects, it is not a constructor, so you cannot create instances of Math. Instead, you use its properties and methods directly.
+* Properties provide useful mathematical constants:
+o Math.PI → Value of π (3.14159...)
+o Math.E → Euler's number (2.718...)
+o Math.SQRT2 → Square root of 2
+o Math.LN2 → Natural logarithm of 2
+* Methods allow performing common mathematical operations:
+o Math.sqrt(x) → Square root
+o Math.pow(x, y) → x raised to the power y
+o Math.round(x) → Rounds to nearest integer
+o Math.ceil(x) → Rounds up
+o Math.floor(x) → Rounds down
+o Math.random() → Generates a random number between 0 and 1
+o Math.max(a, b, ...) → Largest value
+o Math.min(a, b, ...) → Smallest value
+This program demonstrates how the Math object can be used for arithmetic, rounding, trigonometry, logarithms, and random number generation, which are essential in problem-solving, games, simulations, and real-world applications.
+
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Math Object Example</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f9fafc; text-align: center; margin: 20px; }
+    button { padding: 10px 20px; margin: 8px; border: none; border-radius: 6px; cursor: pointer; background: #28a745; color: white; }
+    button:hover { background: #1e7e34; transition: 0.3s; }
+    #output { margin-top: 20px; background: #fff; padding: 15px; border-radius: 8px; text-align: left; }
+  </style>
+</head>
+<body>
+  <h1>Math Object Demo</h1>
+  <button onclick="showConstants()">Math Constants</button>
+  <button onclick="randomNum()">Random Number</button>
+  <button onclick="roundNum()">Round</button>
+  <button onclick="floorNum()">Floor</button>
+  <button onclick="ceilNum()">Ceil</button>
+  <button onclick="maxMin()">Max & Min</button>
+  <button onclick="powerRoot()">Power & Square Root</button>
+  <button onclick="trigonometry()">Trigonometry</button>
+  <div id="output"></div>
+  <script>
+    function showConstants() {
+      let result = `
+        Math.PI = ${Math.PI} <br>
+        Math.E = ${Math.E} <br>
+        Math.SQRT2 = ${Math.SQRT2} <br>
+        Math.LN2 = ${Math.LN2}
+      `;
+      document.getElementById("output").innerHTML = result;
+    }
+    function randomNum() {
+      let result = Math.random(); // random number between 0 and 1
+      document.getElementById("output").innerHTML = "Random Number (0-1): " + result;
+    }
+    function roundNum() {
+      let num = 4.7;
+      document.getElementById("output").innerHTML =
+        `Number: ${num} <br> Math.round(${num}) = ${Math.round(num)}`;
+    }
+    function floorNum() {
+      let num = 4.9;
+      document.getElementById("output").innerHTML =
+        `Number: ${num} <br> Math.floor(${num}) = ${Math.floor(num)}`;
+    }
+    function ceilNum() {
+      let num = 4.1;
+      document.getElementById("output").innerHTML =
+        `Number: ${num} <br> Math.ceil(${num}) = ${Math.ceil(num)}`;
+    }
+
+    function maxMin() {
+      let nums = [5, 12, 3, 20, 7];
+      let max = Math.max(...nums);
+      let min = Math.min(...nums);
+      document.getElementById("output").innerHTML =
+        `Numbers: ${nums} <br> Max = ${max}, Min = ${min}`;
+    }
+    function powerRoot() {
+      let num = 9;
+      document.getElementById("output").innerHTML =
+        `Math.pow(3, 2) = ${Math.pow(3, 2)} <br>
+         Math.sqrt(${num}) = ${Math.sqrt(num)}`;
+    }
+    function trigonometry() {
+      let angle = Math.PI / 4; // 45 degrees
+      document.getElementById("output").innerHTML =
+        `Angle = 45° (PI/4 rad) <br>
+         Math.sin(angle) = ${Math.sin(angle)} <br>
+         Math.cos(angle) = ${Math.cos(angle)} <br>
+         Math.tan(angle) = ${Math.tan(angle)}`;
+    }
+  </script>
+</body>
+</html>
+
+
+
+Output:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Exp:7e										Date:
+
+Working of String Object Properties and Methods.
+
+Aim: To Create a program using string object properties and methods.
+
+Description:
+In JavaScript, the String object is used to represent and manipulate text. Strings can be created either as primitive values ("Hello") or as objects (new String("Hello")). The String object provides many properties and methods for working with text effectively.
+* Properties:
+o length → Returns the total number of characters in the string.
+* Common Methods:
+o charAt(index) → Returns the character at the given position.
+o indexOf(substring) → Finds the first occurrence of a substring.
+o lastIndexOf(substring) → Finds the last occurrence of a substring.
+o toUpperCase() / toLowerCase() → Converts text to uppercase or lowercase.
+o substring(start, end) → Extracts a portion of the string.
+o slice(start, end) → Extracts part of a string (supports negative indexes).
+o replace(old, new) → Replaces part of the string with new text.
+o split(separator) → Splits a string into an array.
+o trim() → Removes whitespace from both ends of a string.
+o concat() → Joins two or more strings.
+By using these properties and methods, developers can search, modify, extract, format, and manipulate text data easily. This program demonstrates various string operations useful in form validation, text processing, and real-world applications like chat apps, search engines, and word counters.
+
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>String Object Example</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f4f7fa; text-align: center; margin: 20px; }
+    button { padding: 10px 20px; margin: 8px; border: none; border-radius: 6px; cursor: pointer; background: #ff5733; color: white; }
+    button:hover { background: #cc4629; transition: 0.3s; }
+    #output { margin-top: 20px; background: #fff; padding: 15px; border-radius: 8px; text-align: left; }
+  </style>
+</head>
+<body>
+  <h1>String Object Demo</h1>
+  <button onclick="showProperties()">Properties</button>
+  <button onclick="charAtMethod()">charAt()</button>
+  <button onclick="toUpperCaseMethod()">toUpperCase()</button>
+  <button onclick="toLowerCaseMethod()">toLowerCase()</button>
+  <button onclick="substringMethod()">substring()</button>
+  <button onclick="sliceMethod()">slice()</button>
+  <button onclick="splitMethod()">split()</button>
+  <button onclick="replaceMethod()">replace()</button>
+  <button onclick="concatMethod()">concat()</button>
+  <button onclick="trimMethod()">trim()</button>
+  <button onclick="searchMethod()">search()</button>
+  <button onclick="includesMethod()">includes()</button>
+  <div id="output"></div>
+  <script>
+    let str = "   Hello JavaScript World!   ";
+    function showProperties() {
+      document.getElementById("output").innerHTML =
+        `Original String: "${str}" <br>
+         Length: ${str.length}`;
+    }
+    function charAtMethod() {
+      document.getElementById("output").innerHTML =
+        `str.charAt(6) = "${str.charAt(6)}"`;
+    }
+    function toUpperCaseMethod() {
+      document.getElementById("output").innerHTML =
+        `str.toUpperCase() = "${str.toUpperCase()}"`;
+    }
+    function toLowerCaseMethod() {
+      document.getElementById("output").innerHTML =
+        `str.toLowerCase() = "${str.toLowerCase()}"`;
+    }
+    function substringMethod() {
+      document.getElementById("output").innerHTML =
+        `str.substring(3, 8) = "${str.substring(3, 8)}"`;
+    }
+    function sliceMethod() {
+      document.getElementById("output").innerHTML =
+        `str.slice(3, 8) = "${str.slice(3, 8)}"`;
+    }
+    function splitMethod() {
+      document.getElementById("output").innerHTML =
+        `str.split(" ") = ${str.split(" ")}`;
+    }
+    function replaceMethod() {
+      document.getElementById("output").innerHTML =
+        `str.replace("JavaScript", "JS") = "${str.replace("JavaScript", "JS")}"`;
+    }
+    function concatMethod() {
+      let str2 = " Let's Learn!";
+      document.getElementById("output").innerHTML =
+        `str.concat(str2) = "${str.concat(str2)}"`;
+    }
+    function trimMethod() {
+      document.getElementById("output").innerHTML =
+        `str.trim() = "${str.trim()}"`;
+    }
+    function searchMethod() {
+      document.getElementById("output").innerHTML =
+        `str.search("World") = ${str.search("World")}`;
+    }
+    function includesMethod() {
+      document.getElementById("output").innerHTML =
+        `str.includes("JavaScript") = ${str.includes("JavaScript")}`;
+    }
+  </script>
+</body>
+</html>
+
+Output:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Exp:7f											Date:
+
+Working of Regex Object Properties and Methods.
+
+Aim: To Implement a program using regex object properties and methods.
+
+Description:
+The RegExp object in JavaScript is used for pattern matching and text searching. It allows developers to define a regular expression (pattern) and use it to match, search, or replace text.
+* Properties:
+o source → Returns the text of the regular expression.
+o global → Boolean that shows if the search uses the global flag g.
+o ignoreCase → Boolean that shows if case-insensitive matching i is used.
+o multiline → Boolean that shows if multiline flag m is set.
+* Methods:
+o test(string) → Returns true if the string matches the pattern, else false.
+o exec(string) → Returns the first match as an array (with details).
+o match() (string method) → Returns all matches.
+o replace() (string method) → Replaces matched text.
+o search() (string method) → Returns index of first match.
+o split() (string method) → Splits string by regex pattern.
+
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Regex Validation Example</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; background: #f4f7fa; margin: 20px; }
+    input { padding: 8px; margin: 10px; border-radius: 5px; border: 1px solid #aaa; width: 250px; }
+    button { padding: 8px 15px; margin: 5px; border: none; border-radius: 6px; cursor: pointer; background: #28a745; color: white; }
+    button:hover { background: #1e7e34; transition: 0.3s; }
+    #output { margin-top: 20px; background: #fff; padding: 15px; border-radius: 8px; text-align: left; display: inline-block; }
+    .success { color: green; font-weight: bold; }
+    .error { color: red; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Live Regex Validation</h1>
+  <input type="text" id="email" placeholder="Enter Gmail" /><br />
+  <input type="text" id="phone" placeholder="Enter Phone Number" /><br />
+  <input type="password" id="password" placeholder="Enter Password" /><br />
+  <button onclick="validate()">Validate</button>
+  <div id="output"></div>
+  <script>
+    function validate() {
+      let email = document.getElementById("email").value;
+      let phone = document.getElementById("phone").value;
+      let password = document.getElementById("password").value;
+      // Gmail regex: example@gmail.com
+      let emailRegex = /^[a-zA-Z0-9._%+-]+@gmail\.com$/;
+      // Phone regex: 10 digits
+      let phoneRegex = /^[0-9]{10}$/;
+      // Strong password: min 8 chars, at least 1 uppercase, 1 lowercase, 1 number
+      let passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d).{8,}$/;
+      let output = "";
+      // Email validation
+      if(emailRegex.test(email)) {
+        output += `<p class="success">Valid Gmail: ${email}</p>`;
+      } else {
+        output += `<p class="error">Invalid Gmail</p>`;
+      }
+      // Phone validation
+      if(phoneRegex.test(phone)) {
+        output += `<p class="success">Valid Phone Number: ${phone}</p>`;
+      } else {
+        output += `<p class="error">Invalid Phone Number</p>`;
+      }
+      // Password validation
+      if(passwordRegex.test(password)) {
+        output += `<p class="success">Strong Password</p>`;
+      } else {
+        output += `<p class="error">Weak Password (Min 8 chars, 1 uppercase, 1 lowercase, 1 number)</p>`;
+      }
+      document.getElementById("output").innerHTML = output;
+    }
+  </script>
+</body>
+</html>
+
+
+
+
+
+
+Output:
+
+
+
+
+
+
+
+
+
+
+
+
+
+Exp:7g									Date:
+
+Working of a Date Object Properties and Methods
+
+Aim: To Create a program using date object properties and methods.
+
+Description:
+This program demonstrates the use of the JavaScript Date object, which allows working with dates and times. The Date object provides built-in properties and methods to create, access, and manipulate date and time values.
+In this program, the following operations are performed:
+1. Displaying Current Date and Time - Using the Date() constructor to show the system's current date and time.
+2. Extracting Components of a Date - Using methods like getFullYear(), getMonth(), getDate(), getDay(), getHours(), getMinutes(), and getSeconds() to display different parts of the date.
+3. Modifying a Date - Using setter methods such as setFullYear(), setMonth(), setDate(), and setHours() to update and display a new date.
+4. Calculating Date Difference - Finding the difference between two dates by subtracting date objects and converting the result into days.
+This program helps to understand how JavaScript manages date creation, retrieval, modification, and comparison, which is widely used in applications like event scheduling, countdown timers, calendars, and reminders.
+
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Date Object Example</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; background: #f4f4f4; margin: 20px; }
+    button { padding: 10px 20px; margin: 8px; border: none; border-radius: 6px; cursor: pointer; background: #ff7f50; color: white; }
+    button:hover { background: #e0663d; transition: 0.3s; }
+    #output { margin-top: 20px; background: #fff; padding: 15px; border-radius: 8px; text-align: left; display: inline-block; }
+  </style>
+</head>
+<body>
+  <h1>Date Object Demo</h1>
+  <button onclick="showDate()">Show Current Date & Time</button>
+  <button onclick="showComponents()">Show Date Components</button>
+  <button onclick="updateDate()">Update Date</button>
+  <button onclick="calculateDifference()">Calculate Difference</button>
+  <div id="output"></div>
+  <script>
+    // 1. Show current date and time
+    function showDate() {
+      let now = new Date();
+      document.getElementById("output").innerHTML = "Current Date & Time: " + now;
+    }
+    // 2. Show date components
+    function showComponents() {
+      let now = new Date();
+      let days = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+      let result = `
+        Year: ${now.getFullYear()}<br>
+        Month: ${now.getMonth() + 1} (0=Jan)<br>
+        Date: ${now.getDate()}<br>
+        Day: ${days[now.getDay()]}<br>
+        Hours: ${now.getHours()}<br>
+        Minutes: ${now.getMinutes()}<br>
+        Seconds: ${now.getSeconds()}<br>
+        Milliseconds: ${now.getMilliseconds()}
+      `;
+      document.getElementById("output").innerHTML = result;
+    }
+    // 3. Update date example
+    function updateDate() {
+      let date = new Date();
+      date.setFullYear(2030);
+      date.setMonth(11); // December
+      date.setDate(25);
+      date.setHours(10);
+      date.setMinutes(30);
+      document.getElementById("output").innerHTML = "Updated Date: " + date;
+    }
+    // 4. Calculate difference between two dates
+    function calculateDifference() {
+      let date1 = new Date("2025-12-25");
+      let date2 = new Date();
+      let diff = date1 - date2; // difference in milliseconds
+      let days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      document.getElementById("output").innerHTML = `Days until 25 Dec 2025: ${days} days`;
+    }
+  </script>
+</body>
+</html>
+
+Output:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Exp:7h										Date:
+
+Working of User-defined Object by Using Properties, Methods, Accessors,
+Constructors and Display.
+
+Aim: To Implement a program to explain user-defined object by using properties, methods, accessors, constructors and display.
+
+Description:
+This program demonstrates the concept of user-defined objects in JavaScript using a Student object. A constructor function is created to initialize properties like name and age. The object also includes methods, such as greet() to return a message and display() to show details on the webpage.
+Additionally, accessors (getters and setters) are defined using Object.defineProperty(). The getter retrieves student details, while the setter allows updating the properties dynamically. The program also provides an interactive interface where users can input student details, create a new object, and see the updated results on the screen.
+This example clearly explains how properties, methods, constructors, and accessors can be combined to build custom objects in JavaScript, reflecting object-oriented principles such as encapsulation and reusability.
+
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User-Defined Object Example</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; background: #f4f7fa; margin: 20px; }
+    button { padding: 10px 20px; margin: 8px; border: none; border-radius: 6px; cursor: pointer; background: #6a5acd; color: white; }
+    button:hover { background: #4b3fbf; transition: 0.3s; }
+    #output { margin-top: 20px; background: #fff; padding: 15px; border-radius: 8px; text-align: left; display: inline-block; }
+    input { padding: 5px; margin: 5px; border-radius: 5px; border: 1px solid #aaa; }
+  </style>
+</head>
+<body>
+  <h1>User-Defined Object Demo</h1>
+  <input type="text" id="name" placeholder="Enter Name" />
+  <input type="number" id="age" placeholder="Enter Age" />
+  <button onclick="createStudent()">Create Student</button>
+  <div id="output"></div>
+  <script>
+    // 1. Constructor Function
+    function Student(name, age) {
+      // Properties
+      this.name = name;
+      this.age = age;
+      // Method
+      this.greet = function() {
+        return `Hello, my name is ${this.name} and I am ${this.age} years old.`;
+      };
+      // Accessor (getter & setter)
+      Object.defineProperty(this, "info", {
+        get: function() {
+          return `Student Name: ${this.name}, Age: ${this.age}`;
+        },
+        set: function(obj) {
+          if(obj.name) this.name = obj.name;
+          if(obj.age) this.age = obj.age;
+        }
+      });
+      // Display Method
+      this.display = function() {
+        let out = `
+          <b>Properties:</b> Name = ${this.name}, Age = ${this.age}<br>
+          <b>Method (greet):</b> ${this.greet()}<br>
+          <b>Accessor (info):</b> ${this.info}
+        `;
+        return out;
+      }
+    }
+    // Create student object
+    let student;
+    function createStudent() {
+      let name = document.getElementById("name").value;
+      let age = parseInt(document.getElementById("age").value);
+      student = new Student(name, age);
+      // Display object details
+      document.getElementById("output").innerHTML = student.display();
+      // Update using accessor
+      student.info = {name: name + " Updated", age: age + 1};
+      document.getElementById("output").innerHTML += `<br><b>After Accessor Update:</b> ${student.info}`;
+    }
+  </script>
+</body>
+</html>
+
+
+Output:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Exp:8a										Date:
+
+Working to Compare Three Integers and Display the Larger Number or Equality
+
+Aim: To Implement a program which asks the user to enter three integers, obtains the numbers from the user, and outputs HTML text that displays the larger number followed by the words "LARGER NUMBER" in an information message dialog. If the numbers are equal, display "EQUAL NUMBERS".
+
+Description:
+This program demonstrates how to accept user input through HTML form elements and process the data using JavaScript.
+* The user is prompted to enter three integers.
+* The program compares the numbers using conditional statements (if...else if...else).
+* If one number is larger than the others, it is displayed along with the message "LARGER NUMBER".
+* If all three numbers are equal, the message "EQUAL NUMBERS" is displayed.
+* The result is shown inside a styled message box on the webpage, simulating an information message dialog.
+This program helps understand user input handling, comparison logic, and dynamic content display in JavaScript.
+
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Find Larger Number</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; margin: 20px; background: #f4f4f4; }
+    input { padding: 5px; margin: 5px; border-radius: 5px; border: 1px solid #aaa; width: 100px; }
+    button { padding: 8px 15px; margin: 10px; border: none; border-radius: 6px; cursor: pointer; background: #0077cc; color: white; }
+    button:hover { background: #005fa3; transition: 0.3s; }
+    #output { margin-top: 20px; padding: 15px; background: #fff; border-radius: 8px; display: inline-block; }
+  </style>
+</head>
+<body>
+  <h1>Find the Largest Number </h1>
+  <input type="number" id="num1" placeholder="Enter 1st number">
+  <input type="number" id="num2" placeholder="Enter 2nd number">
+  <input type="number" id="num3" placeholder="Enter 3rd number">
+  <br>
+  <button onclick="findLargest()">Check Largest</button>
+  <div id="output"></div>
+  <script>
+    function findLargest() {
+      // Get numbers from user
+      let a = parseInt(document.getElementById("num1").value);
+      let b = parseInt(document.getElementById("num2").value);
+      let c = parseInt(document.getElementById("num3").value);
+      let output = "";
+      // Check if numbers are equal
+      if(a === b && b === c) {
+        output = "<b>EQUAL NUMBERS</b>";
+      } else {
+        // Find largest
+        let largest = a;
+        if(b > largest) largest = b;
+        if(c > largest) largest = c;
+        output = `<b>${largest} - LARGER NUMBER</b>`;
+      }
+      // Display result
+      document.getElementById("output").innerHTML = output;
+      // Show info message dialog
+      alert(output.replace(/<[^>]*>/g, "")); // remove HTML tags in alert
+    }
+  </script>
+</body>
+</html>
+
+Output:
+
+
+
+
+
+Exp:8b										Date:
+
+Working of Display Week Days Using Switch Case.
+
+Aim: To Implement a program to display week days using switch case.
+
+Description:
+This program demonstrates the use of the switch-case control structure in JavaScript to display the name of the week day based on a numeric input from the user. Switch-case is an alternative to using multiple if...else if...else statements and provides a cleaner and more readable way to handle multiple discrete conditions.
+In this program, the user is asked to enter a number between 1 and 7, each corresponding to a day of the week:
+* 1 → Sunday
+* 2 → Monday
+* 3 → Tuesday
+* 4 → Wednesday
+* 5 → Thursday
+* 6 → Friday
+* 7 → Saturday
+The program uses a switch statement to check the input value and execute the matching case. Each case contains the code to display the corresponding week day. If the user enters a value outside the range 1-7, the default case executes, displaying an error message "Invalid Input! Please enter a number between 1 and 7."
+The main features of the program are:
+1. User Input Handling - The program takes numeric input from the user using an HTML input field.
+2. Switch-Case Structure - Instead of multiple if...else statements, the switch-case structure is used to improve readability and efficiency.
+3. Output Display - The program dynamically displays the corresponding day of the week or an error message in a styled HTML div, making it interactive and visually clear.
+4. Validation - The default case ensures that invalid inputs are properly handled, preventing unexpected behavior.
+This program is useful for learning and understanding:
+* How conditional statements can be implemented in JavaScript.
+* The advantages of switch-case over multiple if...else statements for discrete values.
+* Dynamic content display on a webpage using DOM manipulation.
+* Basic input validation and user-friendly error handling.
+Overall, the program provides a clear demonstration of control structures, user input processing, and conditional logic in JavaScript, which are fundamental concepts in programming and web development.
+
+
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Week Days using Switch Case</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; margin: 20px; background: #f4f4f4; }
+    input { padding: 5px; margin: 5px; border-radius: 5px; border: 1px solid #aaa; width: 150px; }
+    button { padding: 8px 15px; margin: 10px; border: none; border-radius: 6px; cursor: pointer; background: #ff7f50; color: white; }
+    button:hover { background: #e0663d; transition: 0.3s; }
+    #output { margin-top: 20px; padding: 15px; background: #fff; border-radius: 8px; display: inline-block; }
+  </style>
+</head>
+<body>
+  <h1>Display Week Day</h1>
+  <input type="number" id="dayNum" placeholder="Enter day number (1-7)">
+  <br>
+  <button onclick="showWeekDay()">Show Day</button>
+  <div id="output"></div>
+  <script>
+    function showWeekDay() {
+      let day = parseInt(document.getElementById("dayNum").value);
+      let dayName = "";
+      switch(day) {
+        case 1:
+          dayName = "Sunday";
+          break;
+        case 2:
+          dayName = "Monday";
+          break;
+        case 3:
+          dayName = "Tuesday";
+          break;
+        case 4:
+          dayName = "Wednesday";
+          break;
+        case 5:
+          dayName = "Thursday";
+          break;
+        case 6:
+          dayName = "Friday";
+          break;
+        case 7:
+          dayName = "Saturday";
+          break;
+        default:
+          dayName = "Invalid day number! Please enter 1-7.";
+      }
+      document.getElementById("output").innerHTML = `<b>${dayName}</b>`;
+    }
+  </script>
+</body>
+</html>
+
+Output:
+
+
+
+
+
+
+
+
+
+Exp:8c									Date:
+
+Working of print 1 to 10 numbers using for, while and do-while loops.
+
+Aim: To implement a program to print 1 to 10 numbers using for, while and do-while loops.
+
+Description:
+This program demonstrates the use of the three primary looping constructs in JavaScript: for, while, and do-while. Loops are used to execute a block of code repeatedly until a specified condition is met. Using loops effectively reduces code redundancy and is essential for performing repetitive tasks in programming.
+1. For Loop:
+o The for loop is ideal when the number of iterations is known beforehand.
+o Syntax: for(initialization; condition; increment/decrement) { // code }
+o In this program, the for loop iterates from 1 to 10 and prints each number.
+2. While Loop:
+o The while loop is used when the number of iterations is not fixed, but the loop should continue until a certain condition is false.
+o Syntax: while(condition) { // code }
+o Here, the while loop starts with a counter at 1 and continues printing numbers until the counter exceeds 10.
+3. Do-While Loop:
+o The do-while loop is similar to the while loop, but it executes the code at least once before checking the condition.
+o Syntax: do { // code } while(condition);
+o In this program, the do-while loop prints numbers from 1 to 10 and ensures that the loop body executes at least once.
+This program helps students understand iteration, loop control, and counter-based logic, which are fundamental in programming. Loops are widely used in arrays, data processing, calculations, and automation tasks.
+
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Print Numbers Using Loops</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; margin: 20px; background: #f4f7fa; }
+    button { padding: 8px 15px; margin: 10px; border: none; border-radius: 6px; cursor: pointer; background: #0077cc; color: white; }
+    button:hover { background: #005fa3; transition: 0.3s; }
+    #output { margin-top: 20px; padding: 15px; background: #fff; border-radius: 8px; display: inline-block; text-align: left; }
+  </style>
+</head>
+<body>
+  <h1>Print Numbers 1 to 10</h1>
+  <button onclick="printForLoop()">Using For Loop</button>
+  <button onclick="printWhileLoop()">Using While Loop</button>
+  <button onclick="printDoWhileLoop()">Using Do-While Loop</button>
+  <div id="output"></div>
+  <script>
+    function printForLoop() {
+      let result = "For Loop: ";
+      for(let i = 1; i <= 10; i++) {
+        result += i + " ";
+      }
+      document.getElementById("output").innerHTML = result;
+    }
+    function printWhileLoop() {
+      let result = "While Loop: ";
+      let i = 1;
+      while(i <= 10) {
+        result += i + " ";
+        i++;
+      }
+      document.getElementById("output").innerHTML = result;
+    }
+    function printDoWhileLoop() {
+      let result = "Do-While Loop: ";
+      let i = 1;
+      do {
+        result += i + " ";
+        i++;
+      } while(i <= 10);
+      document.getElementById("output").innerHTML = result;
+    }
+  </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+Output:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Exp:8d										Date:
+
+Program to Print Data in an Object Using for-in, forEach, and for-of Loops.
+
+Aim: To Create a program to print data in object using for-in, for-each and for-of loops.
+
+Description:
+In JavaScript, objects store data in key-value pairs. To access and display the object's data, different looping methods can be used:
+1. for-in loop:
+o Iterates over the keys of an object.
+o Access values using object[key].
+2. forEach loop:
+o Used for arrays, not objects directly.
+o To use forEach, the object keys or values are converted into an array using Object.keys(obj) or Object.values(obj).
+3. for-of loop:
+o Iterates over iterable objects like arrays.
+o Like forEach, we convert object keys or values into an array first.
+This program demonstrates how to access and display object data dynamically using different looping methods.
+
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Loops with Object and Array</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; background: #f4f7fa; margin: 20px; }
+    button { padding: 8px 15px; margin: 10px; border: none; border-radius: 6px; cursor: pointer; background: #28a745; color: white; }
+    button:hover { background: #1e7e34; transition: 0.3s; }
+    #output { margin-top: 20px; padding: 15px; background: #fff; border-radius: 8px; display: inline-block; text-align: left; }
+  </style>
+</head>
+<body>
+  <h1>Print Object Data Using Loops</h1>
+  <button onclick="loopForIn()">For-In Loop (Object)</button>
+  <button onclick="loopForEach()">forEach Loop (Array)</button>
+  <button onclick="loopForOf()">For-Of Loop (Array)</button>
+  <div id="output"></div>
+  <script>
+    // Object example
+    const student = {
+      name: "John",
+      age: 20,
+      department: "IT",
+      skills: ["JavaScript", "React", "Node"]
+    };
+    // Array example
+    const fruits = ["Apple", "Banana", "Mango", "Orange"];
+    // 1. For-In loop for object
+    function loopForIn() {
+      let result = "<b>For-In Loop (Object Properties):</b><br>";
+      for(let key in student) {
+        if(student.hasOwnProperty(key)) {
+          result += `${key} : ${student[key]}<br>`;
+        }
+      }
+      document.getElementById("output").innerHTML = result;
+    }
+    // 2. forEach loop for array
+    function loopForEach() {
+      let result = "<b>forEach Loop (Array Elements):</b><br>";
+      fruits.forEach(function(fruit, index) {
+        result += `${index + 1}. ${fruit}<br>`;
+      });
+      document.getElementById("output").innerHTML = result;
+    }
+    // 3. For-Of loop for array
+    function loopForOf() {
+      let result = "<b>For-Of Loop (Array Elements):</b><br>";
+      let count = 1;
+      for(let fruit of fruits) {
+        result += `${count}. ${fruit}<br>`;
+        count++;
+      }
+      document.getElementById("output").innerHTML = result;
+    }
+  </script>
+</body>
+</html>
+
+
+
+
+
+
+
+Output:
+
+
+
+
+
+
+
+
+
+
+
+
+
+Exp:8e										Date:
+
+Program to Determine Whether a Given Number is an Armstrong Number
+
+Aim: To Develop a program to determine whether a given number is an 'ARMSTRONG NUMBER'  or not. [Eg: 153 is an Armstrong number, since sum of the cube of the digits is equal to the  number i.e.,13 + 53+ 33 = 153] 
+
+Description:
+An Armstrong number (also called a narcissistic number) is a number that is equal to the sum of the cubes of its digits.
+* For example, 153 is an Armstrong number because:
+* 1³ + 5³ + 3³ = 1 + 125 + 27 = 153
+* Similarly, 370, 371, and 407 are Armstrong numbers.
+The program takes input from the user, extracts each digit of the number, calculates the cube of each digit, and adds them together. Finally, it compares the sum with the original number:
+* If the sum is equal to the number, it prints "Number is an Armstrong Number".
+* Otherwise, it prints "Not an Armstrong Number".
+This program helps understand loops, arithmetic operations, digit extraction, and conditional statements in JavaScript.
+
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Armstrong Number Check</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; background: #f4f7fa; margin: 20px; }
+    input { padding: 8px; margin: 10px; border-radius: 5px; border: 1px solid #aaa; width: 200px; }
+    button { padding: 8px 15px; margin: 10px; border: none; border-radius: 6px; cursor: pointer; background: #ff4500; color: white; }
+    button:hover { background: #e03e00; transition: 0.3s; }
+    #output { margin-top: 20px; padding: 15px; background: #fff; border-radius: 8px; display: inline-block; }
+  </style>
+</head>
+<body>
+  <h1>Check Armstrong Number</h1>
+  <input type="number" id="num" placeholder="Enter a number">
+  <br>
+  <button onclick="checkArmstrong()">Check</button>
+  <div id="output"></div>
+  <script>
+    function checkArmstrong() {
+      let number = parseInt(document.getElementById("num").value);
+      let sum = 0;
+      let temp = number;
+      let digits = number.toString().length;
+      while(temp > 0) {
+        let digit = temp % 10;
+        sum += Math.pow(digit, digits);
+        temp = Math.floor(temp / 10);
+      }
+      let result = "";
+      if(sum === number) {
+        result = `<b>${number} is an Armstrong Number </b>`;
+      } else {
+        result = `<b>${number} is NOT an Armstrong Number </b>`;
+      }
+      document.getElementById("output").innerHTML = result;
+    }
+  </script>
+</body>
+</html>
+
+Output:
+
+
+
+
+
+Exp:8f											Date:
+
+Program to Display the Denomination of the Amount Deposited in Bank.
+
+Aim: To write a program that calculates and displays the number of notes of each denomination (100, 50, 20, 10, 5, 2, 1) for a given deposited amount.
+
+Description:
+This program demonstrates how to break down a given amount into its currency denominations.
+* The user enters the total amount deposited in the bank.
+* The program calculates the number of notes for each denomination starting from the highest denomination (100) to the lowest (1).
+* It uses the division (/) operator to calculate how many notes of a denomination are needed, and the modulus (%) operator to find the remaining amount for the next lower denomination.
+* Finally, it displays the result in a clear format, e.g., for Rs. 163:
+* 1 - 100's
+* 1 - 50's
+* 1 - 10's
+* 1 - 2's
+* 1 - 1's
+This program helps students understand arithmetic operations, sequential logic, and problem-solving related to real-life banking and cash handling scenarios.
+
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Denomination Calculator</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; background: #f4f7fa; margin: 20px; }
+    input { padding: 8px; margin: 10px; border-radius: 5px; border: 1px solid #aaa; width: 200px; }
+    button { padding: 8px 15px; margin: 10px; border: none; border-radius: 6px; cursor: pointer; background: #0077cc; color: white; }
+    button:hover { background: #005fa3; transition: 0.3s; }
+    #output { margin-top: 20px; padding: 15px; background: #fff; border-radius: 8px; display: inline-block; text-align: left; }
+  </style>
+</head>
+<body>
+  <h1>Bank Denomination Calculator</h1>
+  <input type="number" id="amount" placeholder="Enter Amount">
+  <br>
+  <button onclick="calculateDenomination()">Calculate</button>
+  <div id="output"></div>
+  <script>
+    function calculateDenomination() {
+      let amount = parseInt(document.getElementById("amount").value);
+      let denominations = [100, 50, 20, 10, 5, 2, 1];
+      let result = "";
+      for(let i = 0; i < denominations.length; i++) {
+        let count = Math.floor(amount / denominations[i]);
+        if(count > 0) {
+          result += `${count} - ${denominations[i]}'s<br>`;
+          amount = amount % denominations[i];
+        }
+      }
+      document.getElementById("output").innerHTML = result;
+    }
+  </script>
+</body>
+</html>
+
+Output:
+
+
+
+
+
+
+Exp:9a										Date:
+
+Program to Display Factorial, Fibonacci Series, Prime Numbers, and Palindrome Check Using Functions.
+
+Aim: To Design a appropriate function should be called to display  
+i. Factorial of that number  
+ii. Fibonacci series up to that number 
+iii. Prime numbers up to that number 
+iv. Is it palindrome or not 
+
+Description:
+This program demonstrates the use of user-defined functions in JavaScript for performing different tasks based on a single input number. It provides modularity, reusability, and clarity in the program.
+1. Factorial Function:
+o Calculates the factorial of a number n using a loop.
+o Factorial of n: n! = n × (n-1) × ... × 1.
+2. Fibonacci Function:
+o Prints Fibonacci series up to the given number n.
+o Fibonacci series: 0, 1, 1, 2, 3, 5, 8 ... (sum of previous two numbers).
+3. Prime Numbers Function:
+o Finds and displays all prime numbers less than or equal to n.
+o Prime numbers are numbers greater than 1, divisible only by 1 and themselves.
+4. Palindrome Function:
+o Checks whether the number is a palindrome (reads the same forward and backward).
+o Example: 121 → Palindrome, 123 → Not Palindrome.
+This program reinforces functions, loops, conditionals, arrays, and string manipulation, which are fundamental in programming.
+
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Number Operations - Functions Only</title>
+</head>
+<body>
+  <script>
+    // Factorial
+    function factorial(n) {
+      let fact = 1;
+      for(let i=1; i<=n; i++) fact *= i;
+      return fact;
+    }
+    // Fibonacci Series
+    function fibonacci(n) {
+      let series = [];
+      let a = 0, b = 1;
+      for(let i=0; i<n; i++){
+        series.push(a);
+        let next = a+b;
+        a=b;
+        b=next;
+      }
+      return series;
+    }
+    // Prime Numbers
+    function isPrime(num) {
+      if(num < 2) return false;
+      for(let i=2; i<=Math.sqrt(num); i++){
+        if(num % i === 0) return false;
+      }
+      return true;
+    }
+    function primesUpTo(n){
+      let primes = [];
+      for(let i=2; i<=n; i++){
+        if(isPrime(i)) primes.push(i);
+      }
+      return primes;
+    }
+    // Palindrome Check
+    function isPalindrome(num){
+      let str = num.toString();
+      let reversed = str.split('').reverse().join('');
+      return str === reversed;
+    }
+    // Example calls
+    let number = 18;
+    console.log("Number:", number);
+    console.log("Factorial:", factorial(number));
+    console.log("Fibonacci series:", fibonacci(number));
+    console.log("Prime numbers up to number:", primesUpTo(number));
+    console.log("Is Palindrome?", isPalindrome(number));
+  </script>
+  <div style="display: flex; justify-content: center; align-items: center; height: 100vh;">
+  <h1>Output Showing in Console Panel</h1>
+</div>
+</body></html>
+
+Output:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Exp:9b										Date:
+
+Program to Display Factorial, Fibonacci Series, Prime Numbers, and Palindrome Check Using Buttons.
+
+Aim: To Design a HTML having a text box and four buttons named Factorial, Fibonacci, Prime,  and Palindrome. When a button is pressed an appropriate function should be called to  display  
+i. Factorial of that number  
+ii. Fibonacci series up to that number 
+iii. Prime numbers up to that number 
+iv. Is it palindrome or no
+
+Description:
+This program demonstrates the use of user-defined functions in JavaScript combined with HTML buttons to perform multiple operations based on a single input number.
+* Factorial: Calculates the factorial of the number using a loop.
+* Fibonacci Series: Generates the Fibonacci sequence up to the entered number.
+* Prime Numbers: Finds all prime numbers less than or equal to the given number.
+* Palindrome Check: Verifies if the number reads the same forward and backward.
+Each operation is linked to a separate button. When a button is pressed, the corresponding function executes and displays the result dynamically on the web page. This approach emphasizes modularity, event handling, loops, conditionals, and DOM manipulation in JavaScript.
+
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Number Operations - Interactive</title>
+  <style>
+    body { font-family: Arial; text-align: center; margin: 20px; }
+    input { padding: 8px; width: 200px; margin: 10px; }
+    button { padding: 8px 15px; margin: 5px; cursor: pointer; }
+    #output { margin-top: 20px; padding: 10px; background: #eee; border-radius: 5px; display: inline-block; text-align: left; min-width: 300px;}
+  </style>
+</head>
+<body>
+  <h1>Number Operations</h1>
+  <input type="number" id="num" placeholder="Enter a number">
+  <br>
+  <button onclick="showFactorial()">Factorial</button>
+  <button onclick="showFibonacci()">Fibonacci</button>
+  <button onclick="showPrimes()">Prime Numbers</button>
+  <button onclick="checkPalindrome()">Palindrome</button>
+  <div id="output"></div>
+  <script>
+    function factorial(n) {
+      let fact=1;
+      for(let i=1; i<=n; i++) fact *= i;
+      return fact;
+    }
+    function fibonacci(n) {
+      let series=[], a=0, b=1;
+      for(let i=0;i<n;i++){
+        series.push(a);
+        let next = a+b;
+        a=b;
+        b=next;
+      }
+      return series;
+    }
+    function isPrime(num){
+      if(num<2) return false;
+      for(let i=2;i<=Math.sqrt(num);i++){
+        if(num%i===0) return false;
+      }
+      return true;
+    }
+    function primesUpTo(n){
+      let primes=[];
+      for(let i=2;i<=n;i++){
+        if(isPrime(i)) primes.push(i);
+      }
+      return primes;
+    }
+    function isPalindrome(num){
+      let str=num.toString();
+      return str===str.split('').reverse().join('');
+    }
+    function showFactorial(){
+      let n=parseInt(document.getElementById("num").value);
+      document.getElementById("output").innerHTML=`Factorial of ${n} is ${factorial(n)}`;
+    }
+    function showFibonacci(){
+      let n=parseInt(document.getElementById("num").value);
+      document.getElementById("output").innerHTML=`Fibonacci series up to ${n} terms: ${fibonacci(n).join(", ")}`;
+    }
+    function showPrimes(){
+      let n=parseInt(document.getElementById("num").value);
+      document.getElementById("output").innerHTML=`Prime numbers up to ${n}: ${primesUpTo(n).join(", ")}`;
+    }
+    function checkPalindrome(){
+      let n=document.getElementById("num").value;
+      let result=isPalindrome(n)? `${n} is a Palindrome ` : `${n} is NOT a Palindrome `;
+      document.getElementById("output").innerHTML=result;
+    }
+  </script>
+</body>
+</html>
+
+Output:
+
+
+
+
+
+
+
+
+Exp:9c										Date:
+
+Program to Validate Name, Mobile Number, and E-mail in a Registration Form
+
+Aim: To write a program that validates the following fields in a registration page:
+1. Name: Should start with an alphabet, can be followed by alphanumeric characters, and must have a minimum length of 6 characters.
+2. Mobile Number: Should contain only digits and must be exactly 10 digits long.
+3. E-mail: Should follow a valid email format like xxxxxxx@xxxxxx.xxx.
+
+Description:
+This program demonstrates form validation using JavaScript Regular Expressions (RegEx). The registration form contains three input fields: Name, Mobile, and Email.
+* Name Validation: Ensures the first character is an alphabet, followed by alphabets or numbers, and has at least 6 characters.
+* Mobile Validation: Ensures only 10 numeric digits are entered.
+* Email Validation: Checks for a valid email structure using the pattern username@domain.extension.
+When the user submits the form, JavaScript functions validate each field and display appropriate messages. This program helps in understanding client-side validation, RegEx patterns, and DOM manipulation in web development.
+
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registration Form Validation</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f4f7fa; text-align: center; margin: 20px; }
+    form { display: inline-block; background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+    input { padding: 8px; margin: 10px; border-radius: 5px; border: 1px solid #aaa; width: 250px; }
+    button { padding: 10px 15px; margin-top: 10px; border: none; border-radius: 6px; cursor: pointer; background: #0077cc; color: white; font-weight: bold; }
+    button:hover { background: #005fa3; transition: 0.3s; }
+    .error { color: red; margin-top: 10px; }
+    .success { color: green; margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <h1>Registration Form</h1>
+  <form id="registrationForm">
+    <input type="text" id="name" placeholder="Enter Name"><br>
+    <input type="text" id="mobile" placeholder="Enter Mobile Number"><br>
+    <input type="email" id="email" placeholder="Enter Email"><br>
+    <button type="submit">Register</button>
+    <div id="message"></div>
+  </form>
+  <script>
+    const form = document.getElementById("registrationForm");
+    form.addEventListener("submit", function(event) {
+      event.preventDefault(); // Prevent page reload
+      validateForm();
+    });
+    function validateForm() {
+      const name = document.getElementById("name").value.trim();
+      const mobile = document.getElementById("mobile").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const messageDiv = document.getElementById("message");
+      // Name validation: starts with letter, followed by alphanumeric, min length 6
+      const nameRegex = /^[A-Za-z][A-Za-z0-9]{5,}$/;
+      if(!nameRegex.test(name)) {
+        messageDiv.innerHTML = "<span class='error'>Invalid Name! Must start with a letter, at least 6 characters, alphanumeric only.</span>";
+        return false;
+      }
+      // Mobile validation: exactly 10 digits
+      const mobileRegex = /^[0-9]{10}$/;
+      if(!mobileRegex.test(mobile)) {
+        messageDiv.innerHTML = "<span class='error'>Invalid Mobile! Must be exactly 10 digits.</span>";
+        return false;
+      }
+      // Email validation: basic format xxxxx@xxxx.xxx
+      const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+      if(!emailRegex.test(email)) {
+        messageDiv.innerHTML = "<span class='error'>Invalid Email! Must be in format xxxxx@xxxx.xxx</span>";
+        return false;
+      }
+      // If all validations pass
+      messageDiv.innerHTML = "<span class='success'>Registration Successful </span>";
+      return true;
+    }
+  </script>
+</body>
+</html>
+
+
+
+
+Output:
+
+
+
+
